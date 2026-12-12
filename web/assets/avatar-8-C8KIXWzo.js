@@ -1,0 +1,1 @@
+(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},d=new Error().stack;d&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[d]="7ce455e3-6d54-4088-9a4f-c6e454035d18",e._sentryDebugIdIdentifier="sentry-dbid-7ce455e3-6d54-4088-9a4f-c6e454035d18")}catch{}})();const t="/build/assets/avatar-8-BK_zJ7wP.png";export{t as a};

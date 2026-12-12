@@ -1,0 +1,1 @@
+(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},t=new Error().stack;t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="15e8f138-5f56-4c4c-93c9-79b9935a4edc",e._sentryDebugIdIdentifier="sentry-dbid-15e8f138-5f56-4c4c-93c9-79b9935a4edc")}catch{}})();const n="/build/assets/avatar-4-CtU30128.png";export{n as a};

@@ -1,0 +1,1 @@
+(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},a=new Error().stack;a&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[a]="f74a4a5f-e055-4852-903b-7bbcc07f047b",e._sentryDebugIdIdentifier="sentry-dbid-f74a4a5f-e055-4852-903b-7bbcc07f047b")}catch{}})();const t="/build/assets/avatar-1-DMk2FF1-.png";export{t as a};

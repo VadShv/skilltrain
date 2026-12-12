@@ -1,0 +1,1 @@
+(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},a=new Error().stack;a&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[a]="7b320a8a-6c47-474e-b8d8-fa20856cdae0",e._sentryDebugIdIdentifier="sentry-dbid-7b320a8a-6c47-474e-b8d8-fa20856cdae0")}catch{}})();const n="/build/assets/avatar-6-B6-OBpiL.png";export{n as a};

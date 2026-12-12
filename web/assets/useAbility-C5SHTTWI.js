@@ -1,0 +1,1 @@
+import{ct as t}from"./main-DEUDBe-H.js";(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},d=new Error().stack;d&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[d]="7340197a-2ab7-4c87-8734-7220114dd5d3",e._sentryDebugIdIdentifier="sentry-dbid-7340197a-2ab7-4c87-8734-7220114dd5d3")}catch{}})();const i=()=>t();export{i as u};

@@ -1,0 +1,11 @@
+services:
+  skilltrain:
+    build: .
+    ports:
+      - "3360:3360"
+    environment:
+      - ST_HOST=0.0.0.0
+      - ST_PORT=3360
+      - ST_PUBLIC_URL=http://localhost:3360
+      - ST_DEMO_PASSWORD=password
+    restart: unless-stopped

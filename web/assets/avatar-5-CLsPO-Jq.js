@@ -1,0 +1,1 @@
+(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},d=new Error().stack;d&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[d]="4bbb14de-faaf-4d39-a4c8-0c8d9d33d237",e._sentryDebugIdIdentifier="sentry-dbid-4bbb14de-faaf-4d39-a4c8-0c8d9d33d237")}catch{}})();const n="/build/assets/avatar-5-CmycerLe.png";export{n as a};
