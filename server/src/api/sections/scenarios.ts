@@ -20,4 +20,5 @@ export function registerScenarios(app: FastifyInstance, ctx: ApiCtx, deps: Secti
   app.post('/api/scenarios/optimize-ai-description', (req, reply) => { if (!a(req, reply)) return; reply.send({ description: '' }); });
   app.get('/api/scenarios/protocol-preview', (req, reply) => { if (!a(req, reply)) return; reply.send({ preview: null }); });
   app.get('/api/scenarios/:id', (req, reply) => { if (!a(req, reply)) return; const id = Number((req.params as { id: string }).id); reply.send(store.scenarios.find((s) => s.id === id) ?? { message: 'Не найдено' }); });
+  app.get('/api/scenarios/image/:id', (req, reply) => { if (!a(req, reply)) return; reply.send({ url: null, hasImg: false }); });
 }

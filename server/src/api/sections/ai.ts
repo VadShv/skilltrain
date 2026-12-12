@@ -14,4 +14,5 @@ export function registerAi(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps)
   app.get('/api/ai-reports/dictionary/values', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/ai-assistants', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: store.aiAssistants }); });
   app.get('/api/ai-connectors', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
+  app.get('/api/ai-reports', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
 }

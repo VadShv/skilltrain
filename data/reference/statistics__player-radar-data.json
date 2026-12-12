@@ -1,0 +1,41 @@
+{
+  "player": [],
+  "organization": {
+    "ai": [
+      {
+        "skill_id": "01a26432-01e0-7079-99bf-cf93744cbe5a",
+        "score": 4
+      },
+      {
+        "skill_id": "01a26432-9f56-73fa-8507-28315a67540b",
+        "score": 4
+      },
+      {
+        "skill_id": "01a26433-98de-7180-aaf8-b40e34cd260e",
+        "score": 4
+      },
+      {
+        "skill_id": "01a26434-866b-7009-a8e0-abfd3c0292d7",
+        "score": 3
+      },
+      {
+        "skill_id": "01a26434-edb2-73a0-9c4a-e7df22163221",
+        "score": 5
+      },
+      {
+        "skill_id": "01a26435-307f-708e-9f12-2c3d56c2ec05",
+        "score": 3
+      }
+    ]
+  },
+  "averages": {
+    "player": [],
+    "organization": {
+      "ai": {
+        "score": 3.83,
+        "skills_counted": 6,
+        "skills_total": 6
+      }
+    }
+  }
+}

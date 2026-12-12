@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "settings": {
+    "name": "Егор",
+    "avatar_url": "https://chunk-storage.skillstrainer.ru/ai-profiles-avatars/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/poster.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eWOIsx3YE5MSlB6SxzOG%2F20261212%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261212T181704Z&X-Amz-SignedHeaders=host&X-Amz-Expires=18000&X-Amz-Signature=3ebfb9b4f724115891d83fc0e6432feaab4e3925368377553ca7fe000200bd60",
+    "voice": "cedar"
+  }
+}

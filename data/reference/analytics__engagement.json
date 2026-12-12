@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "active_count": 1,
+    "avg_games_per_week": 0.22,
+    "inactive_count": 0
+  },
+  "inactive_employees": [],
+  "pagination": {
+    "page": 1,
+    "itemsPerPage": 5,
+    "totalItems": 0,
+    "totalPages": 0
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": "01a26405-5908-73fc-9ec4-254302cd22ac",
+      "email": "ddobrianskaia@astralinux.ru",
+      "is_active": true,
+      "email_verified_at": "2026-12-11T07:33:22.000000Z",
+      "last_login_at": "2026-12-12T18:16:20.000000Z",
+      "cases_completed": 0,
+      "cases_assigned": 2,
+      "profile": {
+        "id": "01a26405-5918-70d7-8037-ae9c572cf1b7",
+        "user_id": "01a26405-5908-73fc-9ec4-254302cd22ac",
+        "phone": null,
+        "name": "Диана",
+        "last_name": "Добрянская",
+        "patronymic": "",
+        "effectiveness": 0,
+        "department_id": null,
+        "position_id": null,
+        "has_avatar": false
+      },
+      "roles": [
+        {
+          "id": 2,
+          "name": "manager"
+        },
+        {
+          "id": 3,
+          "name": "player"
+        }
+      ]
+    },
+    {
+      "id": "01a26406-27ac-70a4-8892-f054f767f670",
+      "email": "vserzhantov@astralinux.ru",
+      "is_active": true,
+      "email_verified_at": "2026-12-11T07:34:15.000000Z",
+      "last_login_at": "2026-12-12T17:45:47.000000Z",
+      "cases_completed": 1,
+      "cases_assigned": 2,
+      "profile": {
+        "id": "01a26406-27bc-7174-aae7-c25b3bd3e675",
+        "user_id": "01a26406-27ac-70a4-8892-f054f767f670",
+        "phone": null,
+        "name": "Владимир",
+        "last_name": "Сержантов",
+        "patronymic": "",
+        "effectiveness": 383,
+        "department_id": null,
+        "position_id": null,
+        "has_avatar": false
+      },
+      "roles": [
+        {
+          "id": 3,
+          "name": "player"
+        }
+      ]
+    },
+    {
+      "id": "01a26408-1a1e-7318-bee1-4101a73b3522",
+      "email": "vfitisova@astralinux.ru",
+      "is_active": true,
+      "email_verified_at": "2026-12-11T07:36:22.000000Z",
+      "last_login_at": null,
+      "cases_completed": 0,
+      "cases_assigned": 2,
+      "profile": {
+        "id": "01a26408-1a28-70cb-a75a-df1259a632f9",
+        "user_id": "01a26408-1a1e-7318-bee1-4101a73b3522",
+        "phone": null,
+        "name": "Валерия",
+        "last_name": "Старовойтова",
+        "patronymic": "",
+        "effectiveness": 0,
+        "department_id": null,
+        "position_id": null,
+        "has_avatar": false
+      },
+      "roles": [
+        {
+          "id": 3,
+          "name": "player"
+        }
+      ]
+    },
+    {
+      "id": "01a26437-33d0-7287-a5e6-665fdbe1f231",
+      "email": "tech_support@skillstrainer.ru",
+      "is_active": true,
+      "email_verified_at": "2026-12-11T08:27:49.000000Z",
+      "last_login_at": null,
+      "cases_completed": 0,
+      "cases_assigned": 0,
+      "profile": {
+        "id": "01a26437-33db-717c-bd74-c713b85dc422",
+        "user_id": "01a26437-33d0-7287-a5e6-665fdbe1f231",
+        "phone": null,
+        "name": "Семен",
+        "last_name": "Техподдержка",
+        "patronymic": "",
+        "effectiveness": 0,
+        "department_id": null,
+        "position_id": null,
+        "has_avatar": false
+      },
+      "roles": [
+        {
+          "id": 3,
+          "name": "player"
+        }
+      ]
+    }
+  ],
+  "first_page_url": "https://astra.skillstrainer.ru/api/users?page=1",
+  "from": 1,
+  "last_page": 1,
+  "last_page_url": "https://astra.skillstrainer.ru/api/users?page=1",
+  "links": [
+    {
+      "url": null,
+      "label": "&laquo; Назад",
+      "active": false
+    },
+    {
+      "url": "https://astra.skillstrainer.ru/api/users?page=1",
+      "label": "1",
+      "active": true
+    },
+    {
+      "url": null,
+      "label": "Вперед &raquo;",
+      "active": false
+    }
+  ],
+  "next_page_url": null,
+  "path": "https://astra.skillstrainer.ru/api/users",
+  "per_page": 25,
+  "prev_page_url": null,
+  "to": 4,
+  "total": 4
+}

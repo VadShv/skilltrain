@@ -1,0 +1,12 @@
+[
+  {
+    "id": "01a26b65-2645-704d-9f3c-3d0d7b9e1a92",
+    "gameId": "01a26436-38cf-7386-9243-904633aff01d",
+    "requestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+    "evaluatorId": null,
+    "status": "completed",
+    "evaluatorType": "ai",
+    "speakerMappingId": null,
+    "reevaluationInProgress": false
+  }
+]

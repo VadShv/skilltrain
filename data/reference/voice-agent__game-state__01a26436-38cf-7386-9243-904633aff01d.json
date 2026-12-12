@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "duration": 900,
+  "time_left": 0,
+  "start_time": "2026-12-12T17:51:29.000000Z",
+  "status": "completed",
+  "ended_at": {
+    "date": "2026-12-12 17:55:18.000000",
+    "timezone_type": 3,
+    "timezone": "UTC"
+  },
+  "is_processed": true,
+  "has_results": true,
+  "recording_state": null
+}
