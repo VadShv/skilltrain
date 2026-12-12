@@ -24,6 +24,7 @@
 | Учётная запись | Роль |
 |---|---|
 | `ddobrianskaia@astralinux.ru` | Менеджер + Игрок (реальная учётка) |
+| `vserzhantov@astralinux.ru` | Игрок (реальная учётка, 2 назначенных тренинга) |
 | `admin@example.com` | Администратор |
 | `manager@example.com` | Менеджер |
 | `employee@example.com` | Сотрудник |

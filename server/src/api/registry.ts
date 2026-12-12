@@ -118,7 +118,8 @@ export async function registerApi(app: FastifyInstance, config: Config): Promise
   app.get('/api/user', (req, reply) => {
     const user = currentUser(req, ctx);
     if (!user) return reply.code(401).send({ message: 'Unauthenticated.' });
-    const loginFile = resolve(config.referenceDir, 'auth-login.json');
+    const isPlayer = user.email.includes('vserzhantov') || user.email.includes('employee@') || user.email.includes('observer@');
+    const loginFile = resolve(config.referenceDir, isPlayer ? 'auth-login-player.json' : 'auth-login.json');
     if (existsSync(loginFile)) {
       try {
         const login = JSON.parse(readFileSync(loginFile, 'utf8')) as { data?: { userData?: unknown } };

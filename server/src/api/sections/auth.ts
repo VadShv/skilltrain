@@ -13,15 +13,15 @@ interface AuthDeps {
   sign: (value: string, secret: Uint8Array) => string;
 }
 
-function loadLoginResponse(referenceDir: string): unknown | null {
-  const file = resolve(referenceDir, 'auth-login.json');
+function loadLoginResponse(referenceDir: string, email: string): unknown | null {
+  const isPlayer = email.includes('vserzhantov') || email.includes('employee@') || email.includes('observer@');
+  const file = resolve(referenceDir, isPlayer ? 'auth-login-player.json' : 'auth-login.json');
   if (!existsSync(file)) return null;
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return null; }
 }
 
 export function registerAuth(app: FastifyInstance, ctx: ApiCtx, deps: AuthDeps): void {
   const { config, store, sessions } = ctx;
-  const realLoginResponse = loadLoginResponse(config.referenceDir);
 
   app.post('/api/auth/login', async (req, reply) => {
     const body = req.body as { email?: string; password?: string; remember?: boolean } | null;
@@ -37,6 +37,7 @@ export function registerAuth(app: FastifyInstance, ctx: ApiCtx, deps: AuthDeps):
     const sid = randomBytes(32).toString('base64url');
     sessions.set(sid, user);
     deps.setSessionCookie(reply, sid);
+    const realLoginResponse = loadLoginResponse(config.referenceDir, email);
     if (realLoginResponse) return reply.code(201).send(realLoginResponse);
     return reply.send(userToResponse(user, store));
   });

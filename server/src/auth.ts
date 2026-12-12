@@ -37,9 +37,10 @@ export async function verifyToken(config: Config, token: string): Promise<AuthUs
 
 export const DEMO_USERS: AuthUser[] = [
   { id: 1, name: 'Диана Добрянская', email: 'ddobrianskaia@astralinux.ru', role: 'admin', organizationId: 1 },
-  { id: 2, name: 'Админ Астра', email: 'admin@example.com', role: 'admin', organizationId: 1 },
-  { id: 3, name: 'Менеджер Астра', email: 'manager@example.com', role: 'manager', organizationId: 1 },
-  { id: 4, name: 'Сотрудник Астра', email: 'employee@example.com', role: 'employee', organizationId: 1 },
-  { id: 5, name: 'Эксперт Астра', email: 'expert@example.com', role: 'expert', organizationId: 1 },
-  { id: 6, name: 'Наблюдатель Астра', email: 'observer@example.com', role: 'observer', organizationId: 1 },
+  { id: 2, name: 'Владимир Сержантов', email: 'vserzhantov@astralinux.ru', role: 'employee', organizationId: 1 },
+  { id: 3, name: 'Админ Астра', email: 'admin@example.com', role: 'admin', organizationId: 1 },
+  { id: 4, name: 'Менеджер Астра', email: 'manager@example.com', role: 'manager', organizationId: 1 },
+  { id: 5, name: 'Сотрудник Астра', email: 'employee@example.com', role: 'employee', organizationId: 1 },
+  { id: 6, name: 'Эксперт Астра', email: 'expert@example.com', role: 'expert', organizationId: 1 },
+  { id: 7, name: 'Наблюдатель Астра', email: 'observer@example.com', role: 'observer', organizationId: 1 },
 ];
