@@ -1,4 +1,6 @@
 import { randomBytes } from 'node:crypto';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import type { FastifyInstance } from 'fastify';
 import type { ApiCtx } from '../registry.ts';
 import type { AuthUser } from '../../auth.ts';
@@ -11,8 +13,15 @@ interface AuthDeps {
   sign: (value: string, secret: Uint8Array) => string;
 }
 
+function loadLoginResponse(referenceDir: string): unknown | null {
+  const file = resolve(referenceDir, 'auth-login.json');
+  if (!existsSync(file)) return null;
+  try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return null; }
+}
+
 export function registerAuth(app: FastifyInstance, ctx: ApiCtx, deps: AuthDeps): void {
   const { config, store, sessions } = ctx;
+  const realLoginResponse = loadLoginResponse(config.referenceDir);
 
   app.post('/api/auth/login', async (req, reply) => {
     const body = req.body as { email?: string; password?: string; remember?: boolean } | null;
@@ -28,6 +37,7 @@ export function registerAuth(app: FastifyInstance, ctx: ApiCtx, deps: AuthDeps):
     const sid = randomBytes(32).toString('base64url');
     sessions.set(sid, user);
     deps.setSessionCookie(reply, sid);
+    if (realLoginResponse) return reply.code(201).send(realLoginResponse);
     return reply.send(userToResponse(user, store));
   });
 

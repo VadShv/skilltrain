@@ -23,13 +23,14 @@
 
 | Учётная запись | Роль |
 |---|---|
+| `ddobrianskaia@astralinux.ru` | Менеджер + Игрок (реальная учётка) |
 | `admin@example.com` | Администратор |
 | `manager@example.com` | Менеджер |
 | `employee@example.com` | Сотрудник |
 | `expert@example.com` | Эксперт-оценщик |
 | `observer@example.com` | Наблюдатель |
 
-Пароль всех учётных записей — `password` (или значение `ST_DEMO_PASSWORD`).
+Пароль всех учётных записей — `Germany2026!` (или значение `ST_DEMO_PASSWORD`).
 
 ### Docker
 

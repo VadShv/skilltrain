@@ -1,0 +1,146 @@
+{
+  "GET /api/organizations/get-meta": {
+    "method": "GET",
+    "path": "/api/organizations/get-meta",
+    "status": 200,
+    "file": "organizations__get-meta.json"
+  },
+  "POST /api/auth/login": {
+    "method": "POST",
+    "path": "/api/auth/login",
+    "status": 201,
+    "file": "auth__login.json"
+  },
+  "GET /api/maintenance/status": {
+    "method": "GET",
+    "path": "/api/maintenance/status",
+    "status": 200,
+    "file": "maintenance__status.json"
+  },
+  "GET /api/scenarios/generations/current": {
+    "method": "GET",
+    "path": "/api/scenarios/generations/current",
+    "status": 200,
+    "file": "scenarios__generations__current.json"
+  },
+  "GET /api/tours/all": {
+    "method": "GET",
+    "path": "/api/tours/all",
+    "status": 200,
+    "file": "tours__all.json"
+  },
+  "GET /api/notifications/": {
+    "method": "GET",
+    "path": "/api/notifications/",
+    "status": 200,
+    "file": "notifications__.json"
+  },
+  "GET /api/organizations/user-stats": {
+    "method": "GET",
+    "path": "/api/organizations/user-stats",
+    "status": 200,
+    "file": "organizations__user-stats.json"
+  },
+  "GET /api/users/card/player-rating/": {
+    "method": "GET",
+    "path": "/api/users/card/player-rating/",
+    "status": 200,
+    "file": "users__card__player-rating__.json"
+  },
+  "GET /api/subscription/my-organization": {
+    "method": "GET",
+    "path": "/api/subscription/my-organization",
+    "status": 200,
+    "file": "subscription__my-organization.json"
+  },
+  "GET /api/competencies/all": {
+    "method": "GET",
+    "path": "/api/competencies/all",
+    "status": 200,
+    "file": "competencies__all.json"
+  },
+  "GET /api/games/staff/summary": {
+    "method": "GET",
+    "path": "/api/games/staff/summary",
+    "status": 200,
+    "file": "games__staff__summary.json"
+  },
+  "GET /api/analytics/engagement": {
+    "method": "GET",
+    "path": "/api/analytics/engagement",
+    "status": 200,
+    "file": "analytics__engagement.json"
+  },
+  "GET /api/games/staff": {
+    "method": "GET",
+    "path": "/api/games/staff",
+    "status": 200,
+    "file": "games__staff.json"
+  },
+  "GET /api/skills/competence/01a263fb-6adf-731e-b891-77cf33236c7d/all": {
+    "method": "GET",
+    "path": "/api/skills/competence/01a263fb-6adf-731e-b891-77cf33236c7d/all",
+    "status": 200,
+    "file": "skills__competence__01a263fb-6adf-731e-b891-77cf33236c7d__all.json"
+  },
+  "GET /api/statistics/player-radar-data": {
+    "method": "GET",
+    "path": "/api/statistics/player-radar-data",
+    "status": 200,
+    "file": "statistics__player-radar-data.json"
+  },
+  "GET /api/games/my/summary": {
+    "method": "GET",
+    "path": "/api/games/my/summary",
+    "status": 200,
+    "file": "games__my__summary.json"
+  },
+  "GET /api/games/my": {
+    "method": "GET",
+    "path": "/api/games/my",
+    "status": 200,
+    "file": "games__my.json"
+  },
+  "GET /api/games/my/history": {
+    "method": "GET",
+    "path": "/api/games/my/history",
+    "status": 200,
+    "file": "games__my__history.json"
+  },
+  "GET /api/scenarios/image/01a263fd-cd49-73c7-aa5f-afb012ecd5ad": {
+    "method": "GET",
+    "path": "/api/scenarios/image/01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+    "status": 200,
+    "file": "scenarios__image__01a263fd-cd49-73c7-aa5f-afb012ecd5ad.json"
+  },
+  "GET /api/statistics/played-competencies": {
+    "method": "GET",
+    "path": "/api/statistics/played-competencies",
+    "status": 200,
+    "file": "statistics__played-competencies.json"
+  },
+  "GET /api/scenarios/all": {
+    "method": "GET",
+    "path": "/api/scenarios/all",
+    "status": 200,
+    "file": "scenarios__all.json"
+  },
+  "GET /api/scenarios/all-for-ai": {
+    "method": "GET",
+    "path": "/api/scenarios/all-for-ai",
+    "status": 200,
+    "file": "scenarios__all-for-ai.json"
+  },
+  "GET /api/account/": {
+    "method": "GET",
+    "path": "/api/account/",
+    "status": 200,
+    "file": "account__.json"
+  },
+  "GET /api/auth/get-timezone-list": {
+    "method": "GET",
+    "path": "/api/auth/get-timezone-list",
+    "status": 200,
+    "file": "auth__get-timezone-list.json"
+  }
+}

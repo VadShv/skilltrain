@@ -1,8 +1,11 @@
 import { randomBytes, createHmac } from 'node:crypto';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import type { FastifyInstance, FastifyRequest, FastifyReply } from 'fastify';
 import type { Config } from '../config.ts';
 import { Store } from './db.ts';
 import { DEMO_USERS, type AuthUser } from '../auth.ts';
+import { ReferenceData, serveReference } from './reference.ts';
 import { registerAuth } from './sections/auth.ts';
 import { registerAccount } from './sections/account.ts';
 import { registerUsers } from './sections/users.ts';
@@ -85,6 +88,26 @@ export async function registerApi(app: FastifyInstance, config: Config): Promise
   const store = new Store(config);
   const sessions = new Map<string, AuthUser>();
   const ctx: ApiCtx = { config, store, sessions };
+  const ref = new ReferenceData(config.referenceDir);
+
+  const PUBLIC_API = new Set([
+    '/api/organizations/get-meta', '/api/maintenance/status', '/api/auth/get-timezone-list',
+    '/api/faq/', '/api/faq/articles', '/api/pages/faq', '/api/pages/help-center',
+  ]);
+
+  app.addHook('preHandler', (req, reply, done) => {
+    if (req.method !== 'GET') return done();
+    const url = req.url.split('?')[0]!;
+    if (!url.startsWith('/api/')) return done();
+    if (url === '/api/user') return done();
+    const isPublic = PUBLIC_API.has(url);
+    if (!isPublic) {
+      const user = currentUser(req, ctx);
+      if (!user) return done();
+    }
+    if (serveReference(ref, req, reply)) return;
+    done();
+  });
 
   app.get('/sanctum/csrf-cookie', (_req, reply) => {
     const token = randomBytes(32).toString('base64url');
@@ -95,6 +118,13 @@ export async function registerApi(app: FastifyInstance, config: Config): Promise
   app.get('/api/user', (req, reply) => {
     const user = currentUser(req, ctx);
     if (!user) return reply.code(401).send({ message: 'Unauthenticated.' });
+    const loginFile = resolve(config.referenceDir, 'auth-login.json');
+    if (existsSync(loginFile)) {
+      try {
+        const login = JSON.parse(readFileSync(loginFile, 'utf8')) as { data?: { userData?: unknown } };
+        if (login.data?.userData) return reply.send(login.data.userData);
+      } catch { /* fall through */ }
+    }
     reply.send(userToResponse(user, store));
   });
 

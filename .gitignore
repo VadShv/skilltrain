@@ -8,3 +8,4 @@ dist/
 test-results/
 recordings/*.har
 recordings/*.json
+server/node_modules/

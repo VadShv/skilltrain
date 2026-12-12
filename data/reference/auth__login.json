@@ -1,0 +1,133 @@
+{
+  "data": {
+    "userAbilityRules": [
+      {
+        "action": "create",
+        "subject": "games"
+      },
+      {
+        "action": "create",
+        "subject": "users"
+      },
+      {
+        "action": "read",
+        "subject": "games"
+      },
+      {
+        "action": "read",
+        "subject": "dashboard-manager"
+      },
+      {
+        "action": "read",
+        "subject": "dashboard-player"
+      },
+      {
+        "action": "read",
+        "subject": "users"
+      },
+      {
+        "action": "update",
+        "subject": "games"
+      },
+      {
+        "action": "update",
+        "subject": "users"
+      },
+      {
+        "action": "manage",
+        "subject": "departments"
+      },
+      {
+        "action": "manage",
+        "subject": "tours"
+      },
+      {
+        "action": "manage",
+        "subject": "profile"
+      },
+      {
+        "action": "manage",
+        "subject": "positions"
+      },
+      {
+        "action": "manage",
+        "subject": "competencies"
+      },
+      {
+        "action": "manage",
+        "subject": "skills"
+      },
+      {
+        "action": "manage",
+        "subject": "chat"
+      },
+      {
+        "action": "manage",
+        "subject": "scenarios"
+      },
+      {
+        "action": "read",
+        "subject": "library"
+      },
+      {
+        "action": "manage",
+        "subject": "library"
+      },
+      {
+        "action": "read",
+        "subject": "analytics"
+      },
+      {
+        "action": "manage",
+        "subject": "rubrics"
+      },
+      {
+        "action": "manage",
+        "subject": "user-custom-fields"
+      }
+    ],
+    "userData": {
+      "id": "01a26405-5908-73fc-9ec4-254302cd22ac",
+      "fullName": "Диана Добрянская",
+      "username": "ddobrianskaia@astralinux.ru",
+      "avatar": false,
+      "email": "ddobrianskaia@astralinux.ru",
+      "timezone": "Europe/Moscow",
+      "isEmailVerified": true,
+      "roles": [
+        "manager",
+        "player"
+      ]
+    },
+    "organizationSettings": {
+      "showGameNumbersForPlayer": false,
+      "allowPlayersChooseExpert": true,
+      "availableLanguages": [
+        "ru"
+      ],
+      "svgLogo": "",
+      "appTitle": "",
+      "browserTitle": null,
+      "favicon": null,
+      "themeColor": null,
+      "themeColorDarken": null,
+      "notificationMessage": null,
+      "twoFactorAvailable": false,
+      "twoFactorMethod": "disabled",
+      "hiddenMenuItems": [],
+      "enabledFeatures": [
+        "knowledge-base",
+        "ai-reports"
+      ],
+      "hideAiResults": false,
+      "hidePlayerRating": false,
+      "showCharacterMemoryToPlayer": true,
+      "showMeetingRecapToPlayer": true,
+      "createUserOnExternalLaunch": true,
+      "allowExternalEmailLinking": true,
+      "maxVsAiGamesPerScenario": null,
+      "employeeReportDailyLimit": null,
+      "employeeReportHourlyLimit": null
+    }
+  }
+}

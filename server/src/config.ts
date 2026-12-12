@@ -31,7 +31,7 @@ export function loadConfig(): Config {
     referenceDir: resolve(root, 'data', 'reference'),
     filesDir: resolve(root, 'data', 'files'),
     jwtSecret: new TextEncoder().encode(env('ST_JWT_SECRET', 'skilltrain-clone-dev-secret-change-me')),
-    demoPassword: env('ST_DEMO_PASSWORD', 'password'),
+    demoPassword: env('ST_DEMO_PASSWORD', 'Germany2026!'),
   };
 }
 

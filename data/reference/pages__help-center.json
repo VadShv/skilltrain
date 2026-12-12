@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+            <link rel="icon" href="https://astra.skillstrainer.ru/ru/favicon.ico" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>SkillsTrainer</title>
+        <meta name="robots" content="noindex, nofollow, noarchive">
+    <link rel="stylesheet" type="text/css" href="https://astra.skillstrainer.ru/loader.css?v=1796677312" />
+    <link rel="manifest" href="https://astra.skillstrainer.ru/ru/site.webmanifest">    <script>
+      (function () {
+        var shownReason = null
+        var ownTimeoutMark = false
+
+        function blockIdFor(reason) {
+          if (reason === 'styles')
+            return 'app-load-styles-failed'
+
+          return reason === 'script' ? 'app-load-failed' : 'app-load-slow'
+        }
+
+        function rememberFailure(reason) {
+          try {
+            // Чужую отметку не трогаем: в ней неотправленный сбой прошлой загрузки.
+            if (localStorage.getItem('app-load-failure') && !ownTimeoutMark)
+              return
+
+            localStorage.setItem('app-load-failure', JSON.stringify({ reason: reason, at: new Date().toISOString() }))
+            ownTimeoutMark = reason === 'timeout'
+          }
+          catch (e) {}
+        }
+
+        function show(reason) {
+          if (shownReason && shownReason !== 'timeout')
+            return
+
+          var block = document.getElementById(blockIdFor(reason))
+
+          if (!block) {
+            if (document.readyState === 'loading')
+              document.addEventListener('DOMContentLoaded', function () { show(reason) })
+
+            return
+          }
+
+          var slowBlock = document.getElementById('app-load-slow')
+          var spinner = document.querySelector('#loading-bg .loading')
+
+          if (slowBlock)
+            slowBlock.hidden = true
+          if (spinner)
+            spinner.hidden = true
+          block.hidden = false
+          shownReason = reason
+          rememberFailure(reason)
+        }
+
+        function failureReason(element) {
+          var url = element.tagName === 'SCRIPT' ? element.src : element.tagName === 'LINK' ? element.href : ''
+
+          if (!url || new URL(url).pathname.indexOf('/build/') === -1)
+            return null
+          if (element.tagName === 'SCRIPT' || element.relList.contains('modulepreload'))
+            return 'script'
+
+          // <link rel="preload" as="style"> не в счёт: сбой стилей покажет сам <link rel="stylesheet">.
+          return element.relList.contains('stylesheet') ? 'styles' : null
+        }
+
+        // error у <script>/<link> не всплывает, ловится только в фазе захвата.
+        window.addEventListener('error', function (event) {
+          if (window.__appMainStarted)
+            return
+
+          // Пока разбирается документ, #loading-bg ещё нет.
+          if (document.readyState !== 'loading' && !document.getElementById('loading-bg'))
+            return
+
+          var reason = event.target && event.target.tagName ? failureReason(event.target) : null
+
+          if (reason)
+            show(reason)
+        }, true)
+
+        var startupTimeoutMs = 20000
+
+        setTimeout(function () {
+          if (!shownReason && document.getElementById('loading-bg'))
+            show('timeout')
+        }, Math.max(0, startupTimeoutMs - performance.now()))
+      })()
+    </script>
+  <link rel="preload" as="style" href="https://astra.skillstrainer.ru/build/assets/main-R3yGd9AL.css" /><link rel="modulepreload" href="https://astra.skillstrainer.ru/build/assets/main-DEUDBe-H.js" /><link rel="stylesheet" href="https://astra.skillstrainer.ru/build/assets/main-R3yGd9AL.css" /><script type="module" src="https://astra.skillstrainer.ru/build/assets/main-DEUDBe-H.js"></script></head>
+
+<body>
+  <div id="app-load-styles-failed" class="initial-loader-overlay" hidden>
+    <div class="initial-loader-message" role="alert">
+      <p class="initial-loader-text">Приложение не загрузилось. Проверьте соединение и обновите страницу.</p>
+      <button type="button" class="initial-loader-refresh" onclick="location.reload()">Обновить</button>
+    </div>
+  </div>
+
+  <div id="app">
+    <div id="loading-bg">
+      <div class="loading-logo">
+                  <svg class="loading-wordmark" xmlns="http://www.w3.org/2000/svg" width="164" height="80" viewBox="168 58 945 462" aria-hidden="true" focusable="false"><defs><linearGradient id="st-logo-ink" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#344b60"></stop><stop offset="1" stop-color="#273b4e"></stop></linearGradient><linearGradient id="st-logo-blue" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#25a5e2"></stop><stop offset="1" stop-color="#0875c5"></stop></linearGradient></defs><path class="loading-arc" fill="none" stroke="url(#st-logo-blue)" stroke-width="14" d="M445 147c45-60 104-81 170-81 111 0 199 79 214 183"></path><path class="loading-arc" fill="none" stroke="url(#st-logo-blue)" stroke-width="14" d="M445 430c40 56 102 82 170 82 75 0 140-30 180-83"></path><g fill="url(#st-logo-ink)" aria-label="skills" transform="matrix(.86 0 0 1 166 237)"><path d="M70.7-51.24c-.28-15.96-12.6-25.62-32.9-25.62-19.18 0-31.08 9.66-31.08 25.2 0 5.04 1.54 9.38 4.2 12.32 2.66 2.66 5.04 3.92 12.32 6.3l23.38 7.28c4.9 1.54 6.58 3.08 6.58 6.16 0 4.62-5.46 7.42-14.56 7.42-5.18 0-9.1-.84-11.62-2.66-2.1-1.54-2.94-3.08-3.78-7.14H4.06c.56 16.66 12.74 25.2 35.7 25.2 10.5 0 18.48-2.24 24.08-6.72s8.96-11.48 8.96-18.9c0-9.8-4.9-16.1-14.84-19.04l-24.78-7.14c-5.46-1.68-6.86-2.8-6.86-5.88 0-4.2 4.48-7 11.34-7 9.38 0 14 3.36 14.14 10.22z"></path><path d="M100.84-46.2v-55.86h-19.6V0h19.6v-24.78l7.84-8.54L126.74 0h22.96l-27.58-47.04 25.76-28.56h-22.26z"></path><path d="M174.66-75.6h-19.6V0h19.6zm0-26.46h-19.6v17.5h19.6z"></path><path d="M208.58-102.06h-19.6V0h19.6z"></path><path d="M242.5-102.06h-19.6V0h19.6z"></path><path d="M318.14-51.24c-.28-15.96-12.6-25.62-32.9-25.62-19.18 0-31.08 9.66-31.08 25.2 0 5.04 1.54 9.38 4.2 12.32 2.66 2.66 5.04 3.92 12.32 6.3l23.38 7.28c4.9 1.54 6.58 3.08 6.58 6.16 0 4.62-5.46 7.42-14.56 7.42-5.18 0-9.1-.84-11.62-2.66-2.1-1.54-2.94-3.08-3.78-7.14H251.5c.56 16.66 12.74 25.2 35.7 25.2 10.5 0 18.48-2.24 24.08-6.72s8.96-11.48 8.96-18.9c0-9.8-4.9-16.1-14.84-19.04l-24.78-7.14c-5.46-1.68-6.86-2.8-6.86-5.88 0-4.2 4.48-7 11.34-7 9.38 0 14 3.36 14.14 10.22z"></path></g><g fill="url(#st-logo-ink)" aria-label="TR" transform="matrix(1.15 0 0 1 190 410)"><path d="M65.52-124.11h37.38v-26.67H2.31v26.67h37.38V0h25.83z"></path><path d="M111.02 0h25.2v-58.8h26.67c17.43.42 20.37 4.83 20.16 28.56.21 14.28.84 21.63 2.94 30.24h28.56v-3.99c-4.41-2.1-5.25-5.46-5.46-18.69.21-35.28-1.89-42.21-15.75-49.56 12.6-6.3 19.11-18.27 19.11-35.7 0-26.04-15.33-42.84-39.06-42.84h-62.37zm25.2-84.42v-40.53h32.34c11.76 0 18.06 7.14 18.06 20.37 0 13.86-6.3 20.16-19.95 20.16z"></path></g><path fill="url(#st-logo-blue)" d="M180.36-52.92 197.64 0h55.44l-90.72-262.44H102.6L9.36 0h55.08l17.64-52.92zm-14.76-45H97.2l34.2-102.6z" aria-label="A" transform="matrix(.86 0 0 1 433 418)"></path><path fill="url(#st-logo-blue)" d="M678 154h60v264h-60z"></path><g fill="url(#st-logo-blue)" aria-label="NER" transform="matrix(.86 0 0 1 749 410)"><path d="M107.31 0h31.5v-153.09h-31.5v104.16L46.62-153.09H14.28V0h31.5v-105.84z"></path><path d="M193.71-65.94H267v-26.25h-73.29v-34.65h79.17v-26.25H162.21V0h114.45v-26.25h-82.95z"></path><path d="M327.99-60.69h36.12c13.65 0 19.53 5.46 19.53 18.06v6.3c-.21 3.99-.21 7.77-.21 10.08 0 14.49.84 18.9 4.62 26.25h33.81v-5.67c-4.83-2.73-6.72-5.88-6.72-12.6-.84-45.15-1.68-47.25-21.21-55.65 17.22-6.72 25.83-19.11 25.83-37.8 0-12.18-4.2-23.31-11.55-30.87-6.93-7.14-16.59-10.5-29.61-10.5h-82.11V0h31.5zm0-26.25v-39.9H366c9.03 0 12.6.84 16.59 3.99 3.78 3.15 5.67 8.4 5.67 15.54 0 7.35-1.89 13.23-5.67 16.38-3.57 2.94-7.56 3.99-16.59 3.99z"></path></g></svg>
+          <span class="loading" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="164" height="80" viewBox="168 58 945 462" focusable="false"><path class="loading-comet loading-comet-tail" pathLength="100" fill="none" stroke="#25a5e2" stroke-opacity=".45" stroke-width="14" stroke-linecap="round" d="M445 147c45-60 104-81 170-81 111 0 199 79 214 183M795 429c-40 53-105 83-180 83-68 0-130-26-170-82"></path><path class="loading-comet loading-comet-head" pathLength="100" fill="none" stroke="url(#st-logo-blue)" stroke-width="14" stroke-linecap="round" d="M445 147c45-60 104-81 170-81 111 0 199 79 214 183M795 429c-40 53-105 83-180 83-68 0-130-26-170-82"></path></svg>
+          </span>
+              </div>
+      <p class="loading-label" role="status">Загрузка</p>
+      <div id="app-load-slow" class="initial-loader-message" role="alert" hidden>
+        <p class="initial-loader-text">Загрузка идёт дольше обычного. Проверьте соединение и обновите страницу.</p>
+        <button type="button" class="initial-loader-refresh" onclick="location.reload()">Обновить</button>
+      </div>
+      <div id="app-load-failed" class="initial-loader-message" role="alert" hidden>
+        <p class="initial-loader-text">Приложение не загрузилось. Проверьте соединение и обновите страницу.</p>
+        <button type="button" class="initial-loader-refresh" onclick="location.reload()">Обновить</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const loaderColor = localStorage.getItem('vuexy-initial-loader-bg') || 'rgb(248,247,250)'
+
+    if (loaderColor)
+      document.documentElement.style.setProperty('--initial-loader-bg', loaderColor)
+    if (loaderColor)
+      document.documentElement.style.setProperty('--initial-loader-bg', loaderColor)
+    </script>
+  </body>
+</html>

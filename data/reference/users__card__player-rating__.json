@@ -1,0 +1,30 @@
+[
+  {
+    "id": "01a26405-5908-73fc-9ec4-254302cd22ac",
+    "full_name": "Диана Добрянская",
+    "effectiveness": 0,
+    "has_avatar": false,
+    "rank": 1
+  },
+  {
+    "id": "01a26406-27ac-70a4-8892-f054f767f670",
+    "full_name": "Владимир Сержантов",
+    "effectiveness": 0,
+    "has_avatar": false,
+    "rank": 2
+  },
+  {
+    "id": "01a26408-1a1e-7318-bee1-4101a73b3522",
+    "full_name": "Валерия Старовойтова",
+    "effectiveness": 0,
+    "has_avatar": false,
+    "rank": 3
+  },
+  {
+    "id": "01a26437-33d0-7287-a5e6-665fdbe1f231",
+    "full_name": "Семен Техподдержка",
+    "effectiveness": 0,
+    "has_avatar": false,
+    "rank": 4
+  }
+]
