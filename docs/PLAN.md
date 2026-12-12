@@ -42,3 +42,12 @@
 - [x] Dockerfile, docker-compose.yml
 - [x] start.sh
 - [x] Публикация на GitHub: https://github.com/VadShv/skilltrain
+
+## Этап 6 — Реальный прогон тренинга (выполнено)
+
+- [x] Запись live-сессии: пользователь прошёл голосовой тренинг
+- [x] 39 API-эндпоинтов захвачено (voice-agent, evaluations, game-results)
+- [x] 67 скриншотов процесса прохождения
+- [x] Голосовой агент: game-session, game-state, session-screen, agent-session
+- [x] Видео аватара: listen.mp4, talk.mp4, transitions.json
+- [x] Оценки и результаты: evaluations, video-comments, participant-protocol

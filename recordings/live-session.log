@@ -1,0 +1,73 @@
+[2026-12-12T17:45:37.661Z] запуск браузера...
+[2026-12-12T17:45:39.045Z] вход...
+[2026-12-12T17:45:41.072Z] API GET /api/organizations/get-meta → 200
+[2026-12-12T17:45:44.753Z] API POST /api/auth/login → 201
+[2026-12-12T17:45:45.814Z] API GET /api/maintenance/status → 200
+[2026-12-12T17:45:46.054Z] API POST /broadcasting/auth → 200
+[2026-12-12T17:45:46.056Z] API GET /api/tours/championship → 200
+[2026-12-12T17:45:46.061Z] API GET /api/notifications/ → 200
+[2026-12-12T17:45:46.063Z] API GET /api/account/ → 200
+[2026-12-12T17:45:46.063Z] API GET /api/games/my/summary → 200
+[2026-12-12T17:45:46.064Z] API GET /api/statistics/played-competencies → 200
+[2026-12-12T17:45:46.301Z] API GET /api/scenarios/library?excludeUpcoming=1&limit=50 → 200
+[2026-12-12T17:45:46.303Z] API GET /api/games/my?statuses%5B%5D=time_scheduling&statuses%5B%5D=waiting_for_start&statuses%5B%5D=in_progress&statuses%5B%5D=protocol_approval&sort=next&perPage=4&excludeProgramSteps=1 → 200
+[2026-12-12T17:45:46.345Z] API GET /api/scenarios/image/01a263fd-cd49-73c7-aa5f-afb012ecd5ad?variant=banner → 200
+[2026-12-12T17:45:46.398Z] API GET /api/scenarios/image/01a263fe-1b91-7343-ae9e-fde1ada48ab6?variant=banner → 200
+[2026-12-12T17:45:49.290Z] после входа: https://astra.skillstrainer.ru/dashboards/player
+[2026-12-12T17:45:50.663Z] API GET /api/games/my/history?perPage=8&page=1 → 200
+[2026-12-12T17:45:50.667Z] API GET /api/games/my?protocolPending=1&perPage=50&page=1 → 200
+[2026-12-12T17:45:50.810Z] API GET /api/games/my?statuses%5B%5D=time_scheduling&statuses%5B%5D=waiting_for_start&statuses%5B%5D=in_progress&statuses%5B%5D=protocol_approval&sort=next&perPage=8&page=1 → 200
+[2026-12-12T17:45:50.844Z] API GET /api/scenarios/image/01a263fd-cd49-73c7-aa5f-afb012ecd5ad?variant=card → 200
+[2026-12-12T17:45:52.844Z] на странице игр — ждём пользователя
+[2026-12-12T17:45:53.001Z] браузер готов. ПРОХОДИТЕ ТРЕНИНГ — я записываю.
+[2026-12-12T17:45:53.001Z] когда закончите — скажите в CLI
+[2026-12-12T17:46:03.099Z] скриншот #1: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:46:13.245Z] скриншот #2: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:46:23.103Z] скриншот #3: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:46:33.106Z] скриншот #4: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:46:43.113Z] скриншот #5: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:46:53.184Z] скриншот #6: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:03.134Z] скриншот #7: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:13.129Z] скриншот #8: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:23.129Z] скриншот #9: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:33.142Z] скриншот #10: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:43.151Z] скриншот #11: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:47:53.217Z] скриншот #12: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:03.249Z] скриншот #13: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:13.160Z] скриншот #14: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:23.161Z] скриншот #15: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:33.165Z] скриншот #16: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:43.181Z] скриншот #17: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:48:53.172Z] скриншот #18: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:03.229Z] скриншот #19: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:13.186Z] скриншот #20: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:23.204Z] скриншот #21: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:33.188Z] скриншот #22: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:43.204Z] скриншот #23: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:49:53.209Z] скриншот #24: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:50:03.270Z] скриншот #25: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:50:13.276Z] скриншот #26: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:50:23.339Z] скриншот #27: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:50:33.355Z] скриншот #28: https://astra.skillstrainer.ru/games/my
+[2026-12-12T17:50:37.792Z] API GET /api/games/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:50:37.868Z] API GET /api/voice-agent/game-session/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:50:38.578Z] API GET /api/voice-agent/session-screen/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:50:38.585Z] API GET /api/voice-agent/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/talk.mp4 → 200
+[2026-12-12T17:50:38.586Z] API GET /api/voice-agent/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/listen.mp4 → 200
+[2026-12-12T17:50:38.863Z] API GET /api/voice-agent/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/transitions.json → 200
+[2026-12-12T17:51:07.178Z] API PUT /api/voice-agent/session-screen/01a26436-38cf-7386-9243-904633aff01d/notes → 204
+[2026-12-12T17:51:28.565Z] API POST /api/voice-agent/agent-session/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:51:28.622Z] API POST /api/voice-agent/connection-events → 200
+[2026-12-12T17:51:36.412Z] API POST /api/voice-agent/dialog-entry → 200
+[2026-12-12T17:55:17.558Z] API POST /api/voice-agent/end-session/01a26b61-9f18-72d3-8a96-a36ab1c4fbd0 → 200
+[2026-12-12T17:55:18.001Z] API GET /api/game-results/01a26436-38cf-7386-9243-904633aff01d/participant-protocol → 200
+[2026-12-12T17:55:18.013Z] API GET /api/games/01a26436-38cf-7386-9243-904633aff01d/description → 200
+[2026-12-12T17:55:18.179Z] API GET /api/ai-chat/debrief-sources → 200
+[2026-12-12T17:55:18.183Z] API GET /api/voice-agent/game-history/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:55:18.195Z] API GET /api/voice-agent/game-state/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:55:18.201Z] API GET /api/skills/01a2642b-fd38-7172-afc4-979e3fb5e946/all → 200
+[2026-12-12T17:55:18.243Z] API GET /api/evaluations/01a26436-38cf-7386-9243-904633aff01d/get-requests → 200
+[2026-12-12T17:55:18.257Z] API GET /api/evaluations/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:55:18.437Z] API GET /api/evaluations/01a26436-38cf-7386-9243-904633aff01d/video-comments → 200
+[2026-12-12T17:55:18.438Z] API GET /api/voice-agent/ai-profile-settings/01a26436-38cf-7386-9243-904633aff01d → 200
+[2026-12-12T17:55:49.472Z] API GET /api/games/01a26436-38cf-7386-9243-904633aff01d/poster → 200
