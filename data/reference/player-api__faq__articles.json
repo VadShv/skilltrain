@@ -1,0 +1,26 @@
+[
+  {
+    "id": "01a263f7-cf6a-7223-ae25-604cffa34ff7",
+    "title": "Как играть с ИИ",
+    "text": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "video",
+          "attrs": {
+            "id": "01a263f7-2743-7374-ae19-787ea5a0cd53",
+            "HTMLAttributes": {
+              "data-id": "aybfif"
+            }
+          }
+        }
+      ]
+    },
+    "videos": [
+      {
+        "id": "01a263f7-2743-7374-ae19-787ea5a0cd53",
+        "title": "Инструкция Игра с ИИ"
+      }
+    ]
+  }
+]

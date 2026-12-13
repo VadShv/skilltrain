@@ -1,0 +1,138 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": "01a26436-38cf-7386-9243-904633aff01d",
+      "status": "completed",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "myParticipantId": "01a26436-38e1-717d-9e1b-a7ecc69140fa",
+      "myRole": "captain",
+      "myTeam": "A",
+      "scenario": {
+        "id": "01a2642b-fd38-7172-afc4-979e3fb5e946",
+        "title": "ОС сотруднику \"Сбой при ночной миграции\"",
+        "hasImg": false,
+        "competence": {
+          "id": "01a2642c-b989-7146-a6ec-0ec78e292c4b",
+          "title": "ОС Asrta-Linux"
+        },
+        "lede": "Вы — руководитель подразделения Astra Linux , в котором работают аналитик Алексей и дежурный специалист технической команды Егор. Проведите с Егором разговор по итогам плановой ночной волны миграции ОС для заказчика. (Роль Егора будет выполнять ИИ) - на встречу будет до 15 минут. Во время миграции…"
+      },
+      "plannedMinutes": 15,
+      "source": "assigned",
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "preparationMinutes": 0,
+      "isPreparationAvailable": true,
+      "preparationOpensAt": null,
+      "isProtocolProposed": false,
+      "protocolDeadline": null,
+      "canChangeTime": false,
+      "opponent": null,
+      "startedAt": "2026-12-12T17:51:29+00:00",
+      "endedAt": "2026-12-12T17:55:18+00:00",
+      "durationSeconds": 229,
+      "occurredAt": "2026-12-12T17:51:29+00:00",
+      "score": {
+        "value": 3.8,
+        "authorType": "ai"
+      },
+      "checklist": null,
+      "hasProtocol": false,
+      "points": null,
+      "efficiencyPercent": null,
+      "aiEvaluating": false,
+      "resultsHidden": false,
+      "protocolPending": false,
+      "previousAttempt": null,
+      "attempts": null,
+      "programStep": null
+    },
+    {
+      "id": "01a26408-f058-713a-a61d-cfd19a875f29",
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "myParticipantId": "01a26408-f076-7362-9741-cb82b1512a93",
+      "myRole": "captain",
+      "myTeam": "A",
+      "scenario": {
+        "id": "01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+        "title": "Домик на лето",
+        "hasImg": true,
+        "competence": {
+          "id": "01a263fc-978e-7214-92af-a0c917cac689",
+          "title": "Переговоры PRO игра с AI"
+        },
+        "lede": "Предыстория На сайте объявлений появилось предложение о сдаче дачи. Дача расположена в живописном месте на берегу озера, в 80 км от города. Собственник сдает дачу впервые. Потенциальный арендатор — семьянин из города, который ищет место для летнего отдыха семьи. Встреча назначена в кафе у станции.…"
+      },
+      "plannedMinutes": 15,
+      "source": "assigned",
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "preparationMinutes": 0,
+      "isPreparationAvailable": true,
+      "preparationOpensAt": null,
+      "isProtocolProposed": false,
+      "protocolDeadline": null,
+      "canChangeTime": false,
+      "opponent": null,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "occurredAt": "2026-12-11T07:37:17+00:00",
+      "score": null,
+      "checklist": null,
+      "hasProtocol": false,
+      "points": null,
+      "efficiencyPercent": null,
+      "aiEvaluating": false,
+      "resultsHidden": false,
+      "protocolPending": false,
+      "previousAttempt": null,
+      "attempts": {
+        "required": 1,
+        "completed": 0,
+        "completedTotal": 0,
+        "nextGameId": null,
+        "repeatAllowed": true,
+        "limit": null,
+        "repeatsLeft": null,
+        "unlimited": false
+      },
+      "programStep": null
+    }
+  ],
+  "first_page_url": "https://astra.skillstrainer.ru/api/games/my?page=1",
+  "from": 1,
+  "last_page": 1,
+  "last_page_url": "https://astra.skillstrainer.ru/api/games/my?page=1",
+  "links": [
+    {
+      "url": null,
+      "label": "&laquo; Назад",
+      "active": false
+    },
+    {
+      "url": "https://astra.skillstrainer.ru/api/games/my?page=1",
+      "label": "1",
+      "active": true
+    },
+    {
+      "url": null,
+      "label": "Вперед &raquo;",
+      "active": false
+    }
+  ],
+  "next_page_url": null,
+  "path": "https://astra.skillstrainer.ru/api/games/my",
+  "per_page": 8,
+  "prev_page_url": null,
+  "to": 2,
+  "total": 2
+}

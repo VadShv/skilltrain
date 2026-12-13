@@ -1,0 +1,13 @@
+[
+  {
+    "id": "01a26b65-991b-7309-8795-28a67ed7afe5",
+    "data": {
+      "gameId": "01a26436-38cf-7386-9243-904633aff01d",
+      "gameNumber": 6
+    },
+    "type": "evaluation.ready",
+    "title": "Системное оповещение",
+    "time": "Sat Dec 12 2026 17:55:52 GMT+0000",
+    "isSeen": false
+  }
+]
