@@ -27,6 +27,7 @@ import { registerSubscription } from './sections/subscription.ts';
 import { registerRecruiting } from './sections/recruiting.ts';
 import { registerExternal } from './sections/external.ts';
 import { registerVoiceAgent } from './sections/voice-agent.ts';
+import { registerUploads } from './sections/uploads.ts';
 
 const SESSION_COOKIE = 'skillstrainer_session_v2';
 const XSRF_COOKIE = 'XSRF-TOKEN';
@@ -150,6 +151,7 @@ export async function registerApi(app: FastifyInstance, config: Config): Promise
   registerRecruiting(app, ctx, { requireAuth });
   registerExternal(app, ctx, { requireAuth });
   registerVoiceAgent(app, ctx, { requireAuth });
+  registerUploads(app, ctx, { requireAuth });
 
   app.get('/api/health', (_req, reply) => reply.send({ status: 'ok' }));
 }

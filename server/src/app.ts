@@ -32,6 +32,7 @@ export async function buildApp(config: Config): Promise<FastifyInstance> {
   });
 
   await registerApi(app, config);
+  await app.register(import('@fastify/multipart'));
   await registerWeb(app, config.webDir, config.publicUrl);
   setupWebSocket(app);
   setupStun(app);

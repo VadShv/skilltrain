@@ -13,7 +13,6 @@ export function registerAccount(app: FastifyInstance, ctx: ApiCtx, deps: Section
     });
   });
   app.post('/api/account/change-password', (_req, reply) => reply.send({ message: 'Пароль изменён' }));
-  app.post('/api/account/avatar', (_req, reply) => reply.send({ message: 'Аватар обновлён', avatar: null }));
   app.post('/api/account/language', (req, reply) => reply.send({ language: (req.body as { language?: string })?.language ?? 'ru' }));
   app.get('/api/account/two-factor', (_req, reply) => reply.send({ enabled: false, methods: [] }));
   app.post('/api/account/two-factor', (_req, reply) => reply.send({ enabled: true }));
