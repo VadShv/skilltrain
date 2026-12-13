@@ -6,7 +6,7 @@ import { paged } from './shared.ts';
 export function registerQuizzes(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps): void {
   const { store } = ctx;
   app.get('/api/quizzes', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.send(paged(store.quizzes, req)); });
-  app.get('/api/quizzes/my', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.send(paged(store.quizzes, req)); });
+  app.get('/api/quizzes/my', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.code(404).send({ message: 'Not found' }); });
   app.get('/api/quizzes/skills', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.send({ data: store.skills }); });
   app.get('/api/quizzes/new/edit', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.send({ id: null, title: '', questions: [] }); });
   app.get('/api/quizzes/generations', (req, reply) => { if (!deps.requireAuth(req, reply, ctx)) return; reply.send({ data: [] }); });

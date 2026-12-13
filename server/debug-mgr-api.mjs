@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ headless: true, args: ['--no-sandbox', '--ignore-certificate-errors'] });
+const ctx = await browser.newContext({ ignoreHTTPSErrors: true });
+const page = await ctx.newPage();
+const apis = [];
+page.on('response', r => { if (r.url().includes('/api/programs/my') || r.url().includes('/api/quizzes/my')) apis.push(r.url().replace('https://176.108.250.112:3360','') + ' → ' + r.status()); });
+await page.goto('https://176.108.250.112:3360/login', { waitUntil: 'networkidle', timeout: 10000 });
+await page.waitForTimeout(2000);
+await page.fill('input[type="email"]', 'ddobrianskaia@astralinux.ru');
+await page.fill('input[type="password"]', 'Germany2026!');
+await page.click('button[type="submit"]');
+await page.waitForTimeout(8000);
+console.log('Manager calls programs/my or quizzes/my:', apis);
+await browser.close();
