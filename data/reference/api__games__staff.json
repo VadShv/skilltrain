@@ -1,0 +1,408 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "id": "01a26436-38cf-7386-9243-904633aff01d",
+      "number": 6,
+      "status": "completed",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a2642b-fd38-7172-afc4-979e3fb5e946",
+        "title": "ОС сотруднику \"Сбой при ночной миграции\"",
+        "hasImg": false,
+        "competence": {
+          "id": "01a2642c-b989-7146-a6ec-0ec78e292c4b",
+          "title": "ОС Asrta-Linux"
+        },
+        "lede": "Вы — руководитель подразделения Astra Linux , в котором работают аналитик Алексей и дежурный специалист технической команды Егор. Проведите с Егором разговор по итогам плановой ночной волны миграции ОС для заказчика. (Роль Егора будет выполнять ИИ) - на встречу будет до 15 минут. Во время миграции…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26406-27ac-70a4-8892-f054f767f670",
+          "name": "Владимир",
+          "lastName": "Сержантов",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": "2026-12-12T17:51:29+00:00",
+      "endedAt": "2026-12-12T17:55:18+00:00",
+      "durationSeconds": 229,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": "ready",
+      "isEvaluable": true,
+      "playerScores": [
+        {
+          "userId": "01a26406-27ac-70a4-8892-f054f767f670",
+          "aiScore": 3.8,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    },
+    {
+      "id": "01a26436-388f-7220-abf0-71c0dbf64ebf",
+      "number": 5,
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a2642b-fd38-7172-afc4-979e3fb5e946",
+        "title": "ОС сотруднику \"Сбой при ночной миграции\"",
+        "hasImg": false,
+        "competence": {
+          "id": "01a2642c-b989-7146-a6ec-0ec78e292c4b",
+          "title": "ОС Asrta-Linux"
+        },
+        "lede": "Вы — руководитель подразделения Astra Linux , в котором работают аналитик Алексей и дежурный специалист технической команды Егор. Проведите с Егором разговор по итогам плановой ночной волны миграции ОС для заказчика. (Роль Егора будет выполнять ИИ) - на встречу будет до 15 минут. Во время миграции…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26408-1a1e-7318-bee1-4101a73b3522",
+          "name": "Валерия",
+          "lastName": "Старовойтова",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": null,
+      "isEvaluable": false,
+      "playerScores": [
+        {
+          "userId": "01a26408-1a1e-7318-bee1-4101a73b3522",
+          "aiScore": null,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    },
+    {
+      "id": "01a26436-3843-71e5-b6f7-0976ded87ec7",
+      "number": 4,
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a2642b-fd38-7172-afc4-979e3fb5e946",
+        "title": "ОС сотруднику \"Сбой при ночной миграции\"",
+        "hasImg": false,
+        "competence": {
+          "id": "01a2642c-b989-7146-a6ec-0ec78e292c4b",
+          "title": "ОС Asrta-Linux"
+        },
+        "lede": "Вы — руководитель подразделения Astra Linux , в котором работают аналитик Алексей и дежурный специалист технической команды Егор. Проведите с Егором разговор по итогам плановой ночной волны миграции ОС для заказчика. (Роль Егора будет выполнять ИИ) - на встречу будет до 15 минут. Во время миграции…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26405-5908-73fc-9ec4-254302cd22ac",
+          "name": "Диана",
+          "lastName": "Добрянская",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": null,
+      "isEvaluable": false,
+      "playerScores": [
+        {
+          "userId": "01a26405-5908-73fc-9ec4-254302cd22ac",
+          "aiScore": null,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    },
+    {
+      "id": "01a26408-f058-713a-a61d-cfd19a875f29",
+      "number": 3,
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+        "title": "Домик на лето",
+        "hasImg": true,
+        "competence": {
+          "id": "01a263fc-978e-7214-92af-a0c917cac689",
+          "title": "Переговоры PRO игра с AI"
+        },
+        "lede": "Предыстория На сайте объявлений появилось предложение о сдаче дачи. Дача расположена в живописном месте на берегу озера, в 80 км от города. Собственник сдает дачу впервые. Потенциальный арендатор — семьянин из города, который ищет место для летнего отдыха семьи. Встреча назначена в кафе у станции.…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26406-27ac-70a4-8892-f054f767f670",
+          "name": "Владимир",
+          "lastName": "Сержантов",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": null,
+      "isEvaluable": false,
+      "playerScores": [
+        {
+          "userId": "01a26406-27ac-70a4-8892-f054f767f670",
+          "aiScore": null,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    },
+    {
+      "id": "01a26408-efc0-7280-a954-904dd20a69d8",
+      "number": 2,
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+        "title": "Домик на лето",
+        "hasImg": true,
+        "competence": {
+          "id": "01a263fc-978e-7214-92af-a0c917cac689",
+          "title": "Переговоры PRO игра с AI"
+        },
+        "lede": "Предыстория На сайте объявлений появилось предложение о сдаче дачи. Дача расположена в живописном месте на берегу озера, в 80 км от города. Собственник сдает дачу впервые. Потенциальный арендатор — семьянин из города, который ищет место для летнего отдыха семьи. Встреча назначена в кафе у станции.…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26408-1a1e-7318-bee1-4101a73b3522",
+          "name": "Валерия",
+          "lastName": "Старовойтова",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": null,
+      "isEvaluable": false,
+      "playerScores": [
+        {
+          "userId": "01a26408-1a1e-7318-bee1-4101a73b3522",
+          "aiScore": null,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    },
+    {
+      "id": "01a26408-eec8-72ee-b5b2-8416215b024c",
+      "number": 1,
+      "status": "waiting_for_start",
+      "type": "player_vs_ai",
+      "failureReason": null,
+      "annulmentReason": null,
+      "scenario": {
+        "id": "01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+        "title": "Домик на лето",
+        "hasImg": true,
+        "competence": {
+          "id": "01a263fc-978e-7214-92af-a0c917cac689",
+          "title": "Переговоры PRO игра с AI"
+        },
+        "lede": "Предыстория На сайте объявлений появилось предложение о сдаче дачи. Дача расположена в живописном месте на берегу озера, в 80 км от города. Собственник сдает дачу впервые. Потенциальный арендатор — семьянин из города, который ищет место для летнего отдыха семьи. Встреча назначена в кафе у станции.…"
+      },
+      "tour": null,
+      "players": [
+        {
+          "userId": "01a26405-5908-73fc-9ec4-254302cd22ac",
+          "name": "Диана",
+          "lastName": "Добрянская",
+          "hasAvatar": false,
+          "team": "A",
+          "role": "captain"
+        }
+      ],
+      "startUpTo": null,
+      "startTime": null,
+      "isStartTimeAgreed": true,
+      "startTimeSuggestedBy": "01a25ff0-4e78-7338-8a01-9fdf6e130389",
+      "isProtocolProposed": false,
+      "startedAt": null,
+      "endedAt": null,
+      "durationSeconds": null,
+      "isPublic": false,
+      "isResultsVisible": true,
+      "isAiRated": true,
+      "efficiency": {
+        "hasProtocol": false,
+        "efficiency": null
+      },
+      "aiState": null,
+      "isEvaluable": false,
+      "playerScores": [
+        {
+          "userId": "01a26405-5908-73fc-9ec4-254302cd22ac",
+          "aiScore": null,
+          "aiChecklist": null,
+          "humanScore": null
+        }
+      ],
+      "awaitingExperts": [],
+      "expertUserId": null,
+      "deadlineSoon": false,
+      "canChangeTime": false,
+      "aiSessionKind": "required",
+      "participantProtocol": null,
+      "hasParticipantProtocol": false,
+      "program": null
+    }
+  ],
+  "first_page_url": "https://astra.skillstrainer.ru/api/games/staff?page=1",
+  "from": 1,
+  "last_page": 1,
+  "last_page_url": "https://astra.skillstrainer.ru/api/games/staff?page=1",
+  "links": [
+    {
+      "url": null,
+      "label": "&laquo; Назад",
+      "active": false
+    },
+    {
+      "url": "https://astra.skillstrainer.ru/api/games/staff?page=1",
+      "label": "1",
+      "active": true
+    },
+    {
+      "url": null,
+      "label": "Вперед &raquo;",
+      "active": false
+    }
+  ],
+  "next_page_url": null,
+  "path": "https://astra.skillstrainer.ru/api/games/staff",
+  "per_page": 25,
+  "prev_page_url": null,
+  "to": 6,
+  "total": 6,
+  "evaluationColumns": {
+    "ai": true,
+    "human": false
+  }
+}

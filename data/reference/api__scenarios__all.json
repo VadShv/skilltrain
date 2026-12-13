@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01a263fd-cd49-73c7-aa5f-afb012ecd5ad",
+    "title": "Домик на лето",
+    "competence_id": "01a263fc-978e-7214-92af-a0c917cac689",
+    "ai_profile_id": "01a263fd-cc4c-710c-8fd9-b80e6a411657"
+  },
+  {
+    "id": "01a2642b-fd38-7172-afc4-979e3fb5e946",
+    "title": "ОС сотруднику \"Сбой при ночной миграции\"",
+    "competence_id": "01a2642c-b989-7146-a6ec-0ec78e292c4b",
+    "ai_profile_id": "01a26419-146c-7382-9ddc-7f43878efd93"
+  },
+  {
+    "id": "01a263ff-cd60-70e9-a11d-1945698a8f04",
+    "title": "Постановка задачи SMART+",
+    "competence_id": "01a263fd-4f4e-7248-bcc8-c2c797c17fd2",
+    "ai_profile_id": "01a263ff-ccf4-736e-a84e-5a6b40d80b09"
+  },
+  {
+    "id": "01a263fe-1b91-7343-ae9e-fde1ada48ab6",
+    "title": "УПРАВЛЕНИЕ /ОЦЕНКА (ниже ожидания сотрудника) - Продажи",
+    "competence_id": "01a263fb-6adf-731e-b891-77cf33236c7d",
+    "ai_profile_id": "01a263fe-1b4f-70fe-b27d-29660341d73f"
+  },
+  {
+    "id": "01a263fe-89b7-708c-95ce-7cf13ceacd5d",
+    "title": "УПРАВЛЕНИЕ 1-1 Индивидуальный План Улучшений с неэффективным (Продажи)",
+    "competence_id": "01a263fc-2d20-737a-b495-22f170b50819",
+    "ai_profile_id": "01a263fe-8970-71d8-a254-1e3bcb041e0a"
+  },
+  {
+    "id": "01a26401-a14b-715b-8373-d9040aa3faa7",
+    "title": "УПРАВЛЕНИЕ Постановка задачи - Мед Тех",
+    "competence_id": "01a263fd-4f4e-7248-bcc8-c2c797c17fd2",
+    "ai_profile_id": "01a26401-a0c1-7274-a09b-92862c3ed3bb"
+  }
+]

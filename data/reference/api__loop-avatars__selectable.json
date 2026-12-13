@@ -1,0 +1,83 @@
+[
+  {
+    "id": "01a15538-aa28-712e-bded-7a562884185e",
+    "name": "Ж01",
+    "gender": "female",
+    "emotion": "calm",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a15538-aa28-712e-bded-7a562884185e/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a15538-aa28-712e-bded-7a562884185e/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd3a-dd53-712b-a149-84077065444e",
+    "name": "Ж02",
+    "gender": "female",
+    "emotion": "friendly",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd3a-dd53-712b-a149-84077065444e/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd3a-dd53-712b-a149-84077065444e/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd37-6b82-72e4-9264-64312decfd3b",
+    "name": "Ж03",
+    "gender": "female",
+    "emotion": "friendly",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd37-6b82-72e4-9264-64312decfd3b/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd37-6b82-72e4-9264-64312decfd3b/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd34-2be1-7272-93f0-13675c674f16",
+    "name": "Ж04",
+    "gender": "female",
+    "emotion": "friendly",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd34-2be1-7272-93f0-13675c674f16/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd34-2be1-7272-93f0-13675c674f16/v1/listen.mp4"
+  },
+  {
+    "id": "01a15538-1bda-7368-9f46-0253b2b82bee",
+    "name": "М01",
+    "gender": "male",
+    "emotion": "calm",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a15538-1bda-7368-9f46-0253b2b82bee/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a15538-1bda-7368-9f46-0253b2b82bee/v1/listen.mp4"
+  },
+  {
+    "id": "01a18ca0-7446-71b7-ba3a-33cf449af131",
+    "name": "М02",
+    "gender": "male",
+    "emotion": "strict",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a18ca0-7446-71b7-ba3a-33cf449af131/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd3a-3a99-730d-907c-804df516074e",
+    "name": "М03",
+    "gender": "male",
+    "emotion": "friendly",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd3a-3a99-730d-907c-804df516074e/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd3a-3a99-730d-907c-804df516074e/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd36-9e4a-701a-858d-69a1148acd48",
+    "name": "М04",
+    "gender": "male",
+    "emotion": "calm",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd36-9e4a-701a-858d-69a1148acd48/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd36-9e4a-701a-858d-69a1148acd48/v1/listen.mp4"
+  },
+  {
+    "id": "01a1fd35-595e-70b7-b8c5-96748fd0f3bf",
+    "name": "М05",
+    "gender": "male",
+    "emotion": "calm",
+    "version": 1,
+    "posterUrl": "/api/voice-agent/loop-avatars/01a1fd35-595e-70b7-b8c5-96748fd0f3bf/v1/poster.jpg",
+    "listenUrl": "/api/voice-agent/loop-avatars/01a1fd35-595e-70b7-b8c5-96748fd0f3bf/v1/listen.mp4"
+  }
+]

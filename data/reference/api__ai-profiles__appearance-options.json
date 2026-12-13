@@ -1,0 +1,9 @@
+{
+  "studio": true,
+  "live": false,
+  "mascot": false,
+  "voices": {
+    "male": true,
+    "female": true
+  }
+}

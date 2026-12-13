@@ -1,0 +1,1287 @@
+{
+  "datasets": [
+    {
+      "key": "employees",
+      "title": "Сотрудники",
+      "description": "Одна строка — один сотрудник организации. Подходит для списков людей и сводок по отделам и должностям.",
+      "fields": [
+        {
+          "key": "employee_full_name",
+          "title": "Сотрудник",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "employee_email",
+          "title": "E-mail",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "employee_phone",
+          "title": "Телефон",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "department",
+          "title": "Отдел",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "подразделение",
+            "департамент"
+          ]
+        },
+        {
+          "key": "position",
+          "title": "Должность",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "занимаемая должность",
+            "позиция в штате"
+          ]
+        },
+        {
+          "key": "effectiveness",
+          "title": "Эффективность",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "is_active",
+          "title": "Активен",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "registered_at",
+          "title": "Дата регистрации",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "last_login_at",
+          "title": "Последний вход",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "последний вход в систему",
+            "последняя авторизация"
+          ]
+        },
+        {
+          "key": "employee_role_expert",
+          "title": "Роль сотрудника: эксперт",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": false,
+          "synonyms": [
+            "эксперты",
+            "оценщики",
+            "кто оценивает игры"
+          ]
+        },
+        {
+          "key": "employee_role_lead_expert",
+          "title": "Роль сотрудника: ведущий эксперт",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": false
+        },
+        {
+          "key": "employee_role_manager",
+          "title": "Роль сотрудника: руководитель",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": false,
+          "synonyms": [
+            "руководители",
+            "менеджеры"
+          ]
+        },
+        {
+          "key": "employee_role_head",
+          "title": "Роль сотрудника: непосредственный руководитель",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": false,
+          "description": "Роль в системе, а не должность из справочника должностей: руководитель команды, который видит своих подчинённых."
+        },
+        {
+          "key": "employee_role_observer",
+          "title": "Роль сотрудника: наблюдатель",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": false
+        }
+      ],
+      "measures": [
+        {
+          "key": "employees_count",
+          "title": "Количество сотрудников",
+          "synonyms": [
+            "сколько всего сотрудников",
+            "численность",
+            "число людей"
+          ]
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр",
+          "synonyms": [
+            "сколько раз играл",
+            "число игр"
+          ]
+        },
+        {
+          "key": "completed_games_count",
+          "title": "Завершённых игр"
+        },
+        {
+          "key": "completed_games_share",
+          "title": "Доля завершённых игр",
+          "description": "Завершённые игры к общему числу игр отчёта; считается по играм, а не по строкам."
+        },
+        {
+          "key": "vs_ai_games_share",
+          "title": "Доля игр с ИИ",
+          "description": "Игры с ИИ-собеседником к общему числу игр отчёта."
+        },
+        {
+          "key": "scenarios_count",
+          "title": "Уникальных сценариев"
+        },
+        {
+          "key": "active_days_count",
+          "title": "Дней активности",
+          "description": "Календарные дни в вашем часовом поясе, в которые была хотя бы одна игра."
+        },
+        {
+          "key": "evaluations_count",
+          "title": "Количество оценок"
+        },
+        {
+          "key": "avg_score",
+          "title": "Средний балл по навыкам",
+          "synonyms": [
+            "средняя оценка",
+            "средний балл за навык"
+          ]
+        },
+        {
+          "key": "sum_score",
+          "title": "Сумма баллов за навыки",
+          "description": "Сумма всех оценок выборки. Если один навык оценили и ИИ, и эксперт, в сумму войдут обе оценки."
+        },
+        {
+          "key": "median_score",
+          "title": "Медиана балла по навыкам"
+        },
+        {
+          "key": "min_score",
+          "title": "Минимальный балл по навыкам"
+        },
+        {
+          "key": "max_score",
+          "title": "Максимальный балл по навыкам"
+        },
+        {
+          "key": "stddev_score",
+          "title": "Разброс балла по навыкам",
+          "description": "Стандартное отклонение оценок: чем больше, тем сильнее оценки расходятся."
+        },
+        {
+          "key": "first_game_at",
+          "title": "Первая игра"
+        },
+        {
+          "key": "last_game_at",
+          "title": "Последняя игра",
+          "description": "Дата последней игры; с фильтром по мере отвечает на вопрос «кто не играл дольше месяца». У не игравшего ни разу дата пустая, и условие «раньше такой-то даты» его тоже включает.",
+          "synonyms": [
+            "когда последний раз играл",
+            "давно не играл"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "game_participations",
+      "title": "Участия в играх",
+      "description": "Одна строка — участие сотрудника в игре. Основная витрина для отчётов об играх: кто, когда и по какому сценарию играл.",
+      "fields": [
+        {
+          "key": "player_full_name",
+          "title": "Участник",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "player_email",
+          "title": "E-mail участника",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "department",
+          "title": "Отдел",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "подразделение",
+            "департамент"
+          ]
+        },
+        {
+          "key": "position",
+          "title": "Должность",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "занимаемая должность",
+            "позиция в штате"
+          ]
+        },
+        {
+          "key": "game_number",
+          "title": "Номер игры",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "game_type",
+          "title": "Тип игры",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "player_vs_player",
+              "title": "Игра с человеком"
+            },
+            {
+              "value": "player_vs_ai",
+              "title": "Игра с ИИ"
+            },
+            {
+              "value": "training",
+              "title": "Тренировка"
+            },
+            {
+              "value": "uploaded_recording",
+              "title": "Загруженная запись"
+            }
+          ]
+        },
+        {
+          "key": "game_status",
+          "title": "Статус игры",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "time_scheduling",
+              "title": "Согласование времени"
+            },
+            {
+              "value": "waiting_for_start",
+              "title": "Ожидает старта"
+            },
+            {
+              "value": "missed",
+              "title": "Пропущена"
+            },
+            {
+              "value": "in_progress",
+              "title": "Идёт"
+            },
+            {
+              "value": "protocol_approval",
+              "title": "Согласование протокола"
+            },
+            {
+              "value": "failed",
+              "title": "Не состоялась"
+            },
+            {
+              "value": "completed",
+              "title": "Завершена"
+            }
+          ]
+        },
+        {
+          "key": "scenario_title",
+          "title": "Сценарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "tour_title",
+          "title": "Тур",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "team",
+          "title": "Команда",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "A",
+              "title": "Команда A"
+            },
+            {
+              "value": "B",
+              "title": "Команда B"
+            }
+          ]
+        },
+        {
+          "key": "participant_role",
+          "title": "Роль в игре",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Участник или капитан команды; эксперты и наблюдатели в витрину не попадают.",
+          "values": [
+            {
+              "value": "player",
+              "title": "Участник"
+            },
+            {
+              "value": "captain",
+              "title": "Капитан"
+            }
+          ]
+        },
+        {
+          "key": "game_started_at",
+          "title": "Дата игры",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "game_ended_at",
+          "title": "Дата окончания игры",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "game_duration_minutes",
+          "title": "Длительность, мин",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Фактическое время игры: от старта до завершения. У незавершённой игры пусто."
+        },
+        {
+          "key": "expert_full_name",
+          "title": "Эксперт",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "team_effectiveness",
+          "title": "Эффективность команды в игре",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Итог команды за игру — то самое «Итого» с экрана результатов игры. Считается на команду, а не на человека: у двух участников одной команды число совпадёт.",
+          "synonyms": [
+            "баллы за игру",
+            "сумма баллов за игру",
+            "итоговый балл за игру",
+            "результат игры"
+          ]
+        },
+        {
+          "key": "is_test",
+          "title": "Тестовая игра",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Тестовые игры в отчёт по умолчанию не попадают; включаются явным фильтром."
+        },
+        {
+          "key": "has_evaluation",
+          "title": "Участие оценено",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Есть ли по этому участию оценка любого вида. Считается по участию: оценку получает человек, а не игра целиком. Условие то же, что у меры «Доля оценённых участий».",
+          "synonyms": [
+            "есть оценка",
+            "без оценки",
+            "ещё не оценили",
+            "неоценённые игры"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "key": "games_count",
+          "title": "Количество игр",
+          "synonyms": [
+            "сколько раз играл",
+            "число игр"
+          ]
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "scenarios_count",
+          "title": "Уникальных сценариев"
+        },
+        {
+          "key": "completed_games_count",
+          "title": "Завершённых игр"
+        },
+        {
+          "key": "completed_games_share",
+          "title": "Доля завершённых игр",
+          "description": "Завершённые игры к общему числу игр отчёта; считается по играм, а не по строкам."
+        },
+        {
+          "key": "vs_ai_games_share",
+          "title": "Доля игр с ИИ",
+          "description": "Игры с ИИ-собеседником к общему числу игр отчёта."
+        },
+        {
+          "key": "evaluated_share",
+          "title": "Доля оценённых участий",
+          "description": "Участия, по которым есть хотя бы одна оценка навыка. Считается по участиям: оценку получает человек, а не игра целиком."
+        },
+        {
+          "key": "total_duration_minutes",
+          "title": "Суммарная длительность, мин"
+        },
+        {
+          "key": "avg_duration_minutes",
+          "title": "Средняя длительность, мин"
+        },
+        {
+          "key": "avg_effectiveness",
+          "title": "Средняя эффективность",
+          "description": "Среднее по эффективности команд в играх."
+        },
+        {
+          "key": "min_effectiveness",
+          "title": "Минимальная эффективность",
+          "description": "Наименьшая эффективность команды среди игр отчёта."
+        },
+        {
+          "key": "max_effectiveness",
+          "title": "Максимальная эффективность",
+          "description": "Наибольшая эффективность команды среди игр отчёта."
+        },
+        {
+          "key": "median_effectiveness",
+          "title": "Медиана эффективности",
+          "description": "Медиана эффективности команд в играх отчёта."
+        },
+        {
+          "key": "avg_score",
+          "title": "Средний балл по навыкам",
+          "synonyms": [
+            "средняя оценка",
+            "средний балл за навык"
+          ]
+        },
+        {
+          "key": "sum_score",
+          "title": "Сумма баллов за навыки",
+          "description": "Сумма всех оценок выборки. Если один навык оценили и ИИ, и эксперт, в сумму войдут обе оценки."
+        },
+        {
+          "key": "median_score",
+          "title": "Медиана балла по навыкам"
+        },
+        {
+          "key": "first_game_at",
+          "title": "Первая игра"
+        },
+        {
+          "key": "last_game_at",
+          "title": "Последняя игра",
+          "description": "Дата последней игры; с фильтром по мере отвечает на вопрос «кто не играл дольше месяца». У не игравшего ни разу дата пустая, и условие «раньше такой-то даты» его тоже включает.",
+          "synonyms": [
+            "когда последний раз играл",
+            "давно не играл"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skill_evaluations",
+      "title": "Оценки по навыкам",
+      "description": "Одна строка — оценка одного навыка одного участника в одной игре.",
+      "fields": [
+        {
+          "key": "player_full_name",
+          "title": "Участник",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "department",
+          "title": "Отдел",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "подразделение",
+            "департамент"
+          ]
+        },
+        {
+          "key": "game_number",
+          "title": "Номер игры",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "game_type",
+          "title": "Тип игры",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "player_vs_player",
+              "title": "Игра с человеком"
+            },
+            {
+              "value": "player_vs_ai",
+              "title": "Игра с ИИ"
+            },
+            {
+              "value": "training",
+              "title": "Тренировка"
+            },
+            {
+              "value": "uploaded_recording",
+              "title": "Загруженная запись"
+            }
+          ]
+        },
+        {
+          "key": "game_started_at",
+          "title": "Дата игры",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "evaluation_created_at",
+          "title": "Когда выставлена оценка",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Дата самой оценки, а не игры: эксперт может оценить игру спустя дни или недели. Отчёт «оценки за июль» — это про игры июля, и период там ставится на дату игры; это поле нужно, только когда спрашивают про сам момент выставления.",
+          "synonyms": [
+            "когда поставили оценку",
+            "дата выставления оценки"
+          ]
+        },
+        {
+          "key": "scenario_title",
+          "title": "Сценарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "competence_title",
+          "title": "Компетенция",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "skill_title",
+          "title": "Навык",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "author_type",
+          "title": "Кто оценил",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Источник оценки: ИИ, эксперт, самооценка участника, руководитель.",
+          "values": [
+            {
+              "value": "ai",
+              "title": "ИИ"
+            },
+            {
+              "value": "expert",
+              "title": "Эксперт"
+            },
+            {
+              "value": "player",
+              "title": "Самооценка"
+            },
+            {
+              "value": "manager",
+              "title": "Руководитель"
+            },
+            {
+              "value": "head",
+              "title": "Непосредственный руководитель"
+            }
+          ]
+        },
+        {
+          "key": "author_full_name",
+          "title": "Автор оценки",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "ФИО человека, поставившего оценку; у оценок ИИ пусто."
+        },
+        {
+          "key": "score",
+          "title": "Балл за навык",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "comment",
+          "title": "Комментарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "is_test",
+          "title": "Тестовая игра",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Тестовые игры в отчёт по умолчанию не попадают; включаются явным фильтром."
+        }
+      ],
+      "measures": [
+        {
+          "key": "evaluations_count",
+          "title": "Количество оценок"
+        },
+        {
+          "key": "avg_score",
+          "title": "Средний балл по навыкам",
+          "synonyms": [
+            "средняя оценка",
+            "средний балл за навык"
+          ]
+        },
+        {
+          "key": "sum_score",
+          "title": "Сумма баллов за навыки",
+          "description": "Сумма всех оценок выборки. Если один навык оценили и ИИ, и эксперт, в сумму войдут обе оценки."
+        },
+        {
+          "key": "median_score",
+          "title": "Медиана балла по навыкам"
+        },
+        {
+          "key": "min_score",
+          "title": "Минимальный балл по навыкам"
+        },
+        {
+          "key": "max_score",
+          "title": "Максимальный балл по навыкам"
+        },
+        {
+          "key": "stddev_score",
+          "title": "Разброс балла по навыкам",
+          "description": "Стандартное отклонение оценок: чем больше, тем сильнее оценки расходятся."
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр",
+          "synonyms": [
+            "сколько раз играл",
+            "число игр"
+          ]
+        },
+        {
+          "key": "skills_count",
+          "title": "Уникальных навыков"
+        },
+        {
+          "key": "competencies_count",
+          "title": "Уникальных компетенций"
+        },
+        {
+          "key": "first_evaluation_at",
+          "title": "Первая оценка"
+        },
+        {
+          "key": "last_evaluation_at",
+          "title": "Последняя оценка"
+        }
+      ]
+    },
+    {
+      "key": "session_comments",
+      "title": "Комментарии к сессиям",
+      "description": "Одна строка — один комментарий, оставленный к моменту записи сессии (сессия — это игра). Здесь лежат сами тексты комментариев и то, кто и когда их оставил. Комментарий к ОЦЕНКЕ навыка — это другое: он лежит в витринах оценок полем «Комментарий».",
+      "fields": [
+        {
+          "key": "player_full_name",
+          "title": "Участник",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "department",
+          "title": "Отдел",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "подразделение",
+            "департамент"
+          ]
+        },
+        {
+          "key": "game_number",
+          "title": "Номер игры",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "game_type",
+          "title": "Тип игры",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "player_vs_player",
+              "title": "Игра с человеком"
+            },
+            {
+              "value": "player_vs_ai",
+              "title": "Игра с ИИ"
+            },
+            {
+              "value": "training",
+              "title": "Тренировка"
+            },
+            {
+              "value": "uploaded_recording",
+              "title": "Загруженная запись"
+            }
+          ]
+        },
+        {
+          "key": "game_started_at",
+          "title": "Дата игры",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "comment_created_at",
+          "title": "Когда оставлен комментарий",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Дата самого комментария, а не сессии: к записи возвращаются и через недели. Отчёт «комментарии за июль» — это про сессии июля, и период там ставится на дату сессии; это поле нужно, только когда спрашивают про сам момент, когда комментарий оставили."
+        },
+        {
+          "key": "scenario_title",
+          "title": "Сценарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "author_type",
+          "title": "Кто оставил комментарий",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Источник комментария: ИИ, эксперт, руководитель. Комментарии ИИ — это разметка записи, которую делает система, а не человек.",
+          "values": [
+            {
+              "value": "ai",
+              "title": "ИИ"
+            },
+            {
+              "value": "expert",
+              "title": "Эксперт"
+            },
+            {
+              "value": "player",
+              "title": "Самооценка"
+            },
+            {
+              "value": "manager",
+              "title": "Руководитель"
+            },
+            {
+              "value": "head",
+              "title": "Непосредственный руководитель"
+            }
+          ]
+        },
+        {
+          "key": "comment_author_full_name",
+          "title": "Автор комментария",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "ФИО человека, оставившего комментарий; у комментариев ИИ пусто."
+        },
+        {
+          "key": "comment_position",
+          "title": "Момент в записи, сек",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Секунда записи сессии, к которой привязан комментарий, а не его длина и не время сессии."
+        },
+        {
+          "key": "comment",
+          "title": "Комментарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "is_test",
+          "title": "Тестовая игра",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Тестовые игры в отчёт по умолчанию не попадают; включаются явным фильтром."
+        }
+      ],
+      "measures": [
+        {
+          "key": "comments_count",
+          "title": "Количество комментариев",
+          "synonyms": [
+            "сколько комментариев",
+            "число комментариев"
+          ]
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр"
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "authors_count",
+          "title": "Уникальных авторов",
+          "description": "Сколько разных ЛЮДЕЙ оставили комментарии; ИИ в это число не входит, потому что автора-человека у его комментариев нет."
+        },
+        {
+          "key": "first_comment_at",
+          "title": "Первый комментарий"
+        },
+        {
+          "key": "last_comment_at",
+          "title": "Последний комментарий"
+        }
+      ]
+    },
+    {
+      "key": "scenarios",
+      "title": "Сценарии",
+      "description": "Одна строка — один сценарий организации. Подходит для вопросов о самих сценариях: какие заведены, по каким играют чаще, где результаты выше. Сценарий, по которому не играли ни разу, из отчёта не выпадает — у него нули; тестовые игры в меры не входят никогда.",
+      "fields": [
+        {
+          "key": "scenario_title",
+          "title": "Сценарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "scenario_competence_title",
+          "title": "Компетенция сценария",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "is_team",
+          "title": "Командный сценарий",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Сценарий, в котором две команды играют друг против друга; в остальных участник играет один."
+        }
+      ],
+      "measures": [
+        {
+          "key": "scenarios_count",
+          "title": "Уникальных сценариев"
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр",
+          "description": "Считается по самой игре, а не по её участникам. Поэтому игра, все участники которой — служебные учётные записи или кандидаты подбора, в это число войдёт: такие люди в отчёт не попадают, а их игра попадает."
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "avg_score",
+          "title": "Средний балл по навыкам",
+          "synonyms": [
+            "средняя оценка",
+            "средний балл за навык"
+          ]
+        },
+        {
+          "key": "evaluated_share",
+          "title": "Доля оценённых участий",
+          "description": "Участия, по которым есть хотя бы одна оценка навыка. Считается по участиям: оценку получает человек, а не игра целиком."
+        },
+        {
+          "key": "avg_effectiveness",
+          "title": "Средняя эффективность",
+          "description": "Среднее по эффективности команд в играх."
+        },
+        {
+          "key": "first_game_at",
+          "title": "Первая игра"
+        },
+        {
+          "key": "last_game_at",
+          "title": "Последняя игра"
+        }
+      ]
+    },
+    {
+      "key": "tours",
+      "title": "Туры",
+      "description": "Одна строка — один тур организации. Подходит для вопросов о самих турах: какие заведены, где играют больше, где результаты выше. Тур, по которому не сыграли ни одной игры, из отчёта не выпадает — у него нули. Игра, не отнесённая ни к какому туру, в эту витрину не попадает вовсе; тестовые игры в меры не входят никогда.",
+      "fields": [
+        {
+          "key": "tour_title",
+          "title": "Тур",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        }
+      ],
+      "measures": [
+        {
+          "key": "tours_count",
+          "title": "Количество туров"
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр",
+          "description": "Считается по самой игре, а не по её участникам. Поэтому игра, все участники которой — служебные учётные записи или кандидаты подбора, в это число войдёт: такие люди в отчёт не попадают, а их игра попадает."
+        },
+        {
+          "key": "scenarios_count",
+          "title": "Уникальных сценариев"
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "avg_score",
+          "title": "Средний балл по навыкам",
+          "synonyms": [
+            "средняя оценка",
+            "средний балл за навык"
+          ]
+        },
+        {
+          "key": "evaluated_share",
+          "title": "Доля оценённых участий",
+          "description": "Участия, по которым есть хотя бы одна оценка навыка. Считается по участиям: оценку получает человек, а не игра целиком."
+        },
+        {
+          "key": "avg_effectiveness",
+          "title": "Средняя эффективность",
+          "description": "Среднее по эффективности команд в играх."
+        },
+        {
+          "key": "first_game_at",
+          "title": "Первая игра"
+        },
+        {
+          "key": "last_game_at",
+          "title": "Последняя игра"
+        }
+      ]
+    },
+    {
+      "key": "checklist_evaluations",
+      "title": "Чеклист-оценки",
+      "description": "Одна строка — чеклист, который ИИ заполнил по одному участнику в одной сессии (сессия — это игра). Отвечает на вопросы «сколько пунктов рубрики пройдено из скольких» и «что ИИ написал в общем выводе»; общий вывод лежит в поле «Комментарий» и относится ко всему чеклисту, а не к отдельному пункту. Оценки по НАВЫКАМ с баллами — это другая витрина. Тестовые игры по умолчанию не попадают.",
+      "fields": [
+        {
+          "key": "player_full_name",
+          "title": "Участник",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "department",
+          "title": "Отдел",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "synonyms": [
+            "подразделение",
+            "департамент"
+          ]
+        },
+        {
+          "key": "game_number",
+          "title": "Номер игры",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "game_type",
+          "title": "Тип игры",
+          "type": "enum",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "values": [
+            {
+              "value": "player_vs_player",
+              "title": "Игра с человеком"
+            },
+            {
+              "value": "player_vs_ai",
+              "title": "Игра с ИИ"
+            },
+            {
+              "value": "training",
+              "title": "Тренировка"
+            },
+            {
+              "value": "uploaded_recording",
+              "title": "Загруженная запись"
+            }
+          ]
+        },
+        {
+          "key": "game_started_at",
+          "title": "Дата игры",
+          "type": "date",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "scenario_title",
+          "title": "Сценарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true
+        },
+        {
+          "key": "rubric_name",
+          "title": "Рубрика",
+          "type": "text",
+          "filterable": true,
+          "groupable": true,
+          "selectable": true,
+          "description": "Название чеклист-рубрики, по которой оценивали. У удалённой рубрики пусто."
+        },
+        {
+          "key": "checklist_passed_count",
+          "title": "Пройдено пунктов",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "checklist_total_count",
+          "title": "Всего пунктов",
+          "type": "number",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Сколько пунктов было в той версии рубрики, по которой оценивали; от версии к версии это число меняется."
+        },
+        {
+          "key": "comment",
+          "title": "Комментарий",
+          "type": "text",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true
+        },
+        {
+          "key": "is_test",
+          "title": "Тестовая игра",
+          "type": "boolean",
+          "filterable": true,
+          "groupable": false,
+          "selectable": true,
+          "description": "Тестовые игры в отчёт по умолчанию не попадают; включаются явным фильтром."
+        }
+      ],
+      "measures": [
+        {
+          "key": "evaluations_count",
+          "title": "Количество оценок"
+        },
+        {
+          "key": "games_count",
+          "title": "Количество игр"
+        },
+        {
+          "key": "players_count",
+          "title": "Уникальных участников"
+        },
+        {
+          "key": "avg_passed_share",
+          "title": "Средняя доля пройденного",
+          "description": "Среднее по чеклистам: у каждого своя доля пройденных пунктов, и веса у чеклистов равные — длинная рубрика не перевешивает короткую. Чеклист по пустой рубрике в среднее не входит."
+        },
+        {
+          "key": "fully_passed_share",
+          "title": "Доля полностью пройденных",
+          "description": "Чеклисты, в которых пройдены все пункты, к общему числу чеклистов отчёта. Чеклист по пустой рубрике полностью пройденным не считается."
+        }
+      ]
+    }
+  ],
+  "reference_fields": {
+    "employees.department": "department",
+    "employees.position": "position",
+    "game_participations.department": "department",
+    "game_participations.position": "position",
+    "game_participations.scenario_title": "scenario",
+    "game_participations.tour_title": "tour",
+    "skill_evaluations.department": "department",
+    "skill_evaluations.scenario_title": "scenario",
+    "skill_evaluations.competence_title": "competence",
+    "skill_evaluations.skill_title": "skill",
+    "session_comments.department": "department",
+    "session_comments.scenario_title": "scenario",
+    "scenarios.scenario_title": "scenario",
+    "scenarios.scenario_competence_title": "competence",
+    "tours.tour_title": "tour",
+    "checklist_evaluations.department": "department",
+    "checklist_evaluations.scenario_title": "scenario"
+  }
+}

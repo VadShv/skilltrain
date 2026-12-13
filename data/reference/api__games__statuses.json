@@ -1,0 +1,30 @@
+[
+  {
+    "id": "time_scheduling",
+    "title": "Согласование времени"
+  },
+  {
+    "id": "waiting_for_start",
+    "title": "Ожидание старта"
+  },
+  {
+    "id": "missed",
+    "title": "Пропущена"
+  },
+  {
+    "id": "in_progress",
+    "title": "В процессе"
+  },
+  {
+    "id": "protocol_approval",
+    "title": "Согласование протокола"
+  },
+  {
+    "id": "failed",
+    "title": "Завершена неудачно"
+  },
+  {
+    "id": "completed",
+    "title": "Завершена"
+  }
+]
