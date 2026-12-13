@@ -11,6 +11,11 @@ export function patchedIndexHtml(webDir: string, publicUrl: string): string {
   html = html.replaceAll('href="/loader.css', 'href="/loader.css');
   html = html.replaceAll('/build/assets/', '/assets/');
   html = html.replaceAll('/ru/', '/ru/');
+  // Inject voice STT/TTS bridge
+  const bridgeTag = '<script src="/voice-bridge.js"></script>';
+  if (!html.includes('voice-bridge.js')) {
+    html = html.replace('</head>', bridgeTag + '</head>');
+  }
   return html;
 }
 
