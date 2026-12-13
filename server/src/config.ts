@@ -13,6 +13,8 @@ export interface Config {
   filesDir: string;
   jwtSecret: Uint8Array;
   demoPassword: string;
+  tlsCert: string | null;
+  tlsKey: string | null;
 }
 
 function env(name: string, fallback: string): string {
@@ -32,6 +34,8 @@ export function loadConfig(): Config {
     filesDir: resolve(root, 'data', 'files'),
     jwtSecret: new TextEncoder().encode(env('ST_JWT_SECRET', 'skilltrain-clone-dev-secret-change-me')),
     demoPassword: env('ST_DEMO_PASSWORD', 'Germany2026!'),
+    tlsCert: env('ST_TLS_CERT', '') || null,
+    tlsKey: env('ST_TLS_KEY', '') || null,
   };
 }
 

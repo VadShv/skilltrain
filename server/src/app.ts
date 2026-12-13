@@ -1,11 +1,17 @@
 import type { FastifyInstance, FastifyRequest, FastifyReply } from 'fastify';
+import { readFileSync } from 'node:fs';
 import type { Config } from './config.ts';
 import { registerWeb } from './web.ts';
 import { registerApi } from './api/registry.ts';
+import { setupWebSocket } from './websocket.ts';
+import { setupStun } from './stun.ts';
 
 export async function buildApp(config: Config): Promise<FastifyInstance> {
   const { default: Fastify } = await import('fastify');
-  const app = Fastify({ trustProxy: true, logger: { level: 'info' } });
+  const httpsOptions = config.tlsCert && config.tlsKey
+    ? { https: { key: readFileSync(config.tlsKey), cert: readFileSync(config.tlsCert) } }
+    : {};
+  const app = Fastify({ trustProxy: true, logger: { level: 'info' }, ...httpsOptions });
 
   app.addHook('onRequest', (req, reply, done) => {
     const origin = req.headers.origin;
@@ -26,6 +32,8 @@ export async function buildApp(config: Config): Promise<FastifyInstance> {
 
   await registerApi(app, config);
   await registerWeb(app, config.webDir, config.publicUrl);
+  setupWebSocket(app);
+  setupStun(app);
 
   return app;
 }

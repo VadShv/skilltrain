@@ -13,6 +13,7 @@ export function registerAdmin(app: FastifyInstance, ctx: ApiCtx, deps: SectionDe
   app.get('/api/email-stop-list', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/feature-flags', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: store.featureFlags }); });
   app.get('/api/maintenance/status', (req, reply) => { if (!a(req, reply)) return; reply.send({ maintenance: false, message: null }); });
+  app.get('/status', (_req, reply) => { reply.type('text/html').send('<!DOCTYPE html><html><head><title>SkillTrainer Status</title></head><body><h1>SkillTrainer Clone</h1><p>Status: <strong>operational</strong></p><p>Time: ' + new Date().toISOString() + '</p></body></html>'); });
   app.post('/api/maintenance/status', (req, reply) => { if (!a(req, reply)) return; reply.send({ message: 'Обновлено' }); });
   app.get('/api/loop-avatars', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/loop-avatars/selectable', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });

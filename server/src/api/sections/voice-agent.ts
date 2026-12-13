@@ -10,7 +10,7 @@ export function registerVoiceAgent(app: FastifyInstance, _ctx: ApiCtx, deps: Sec
   app.get('/api/voice-agent/dialog-entry', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.post('/api/voice-agent/dialog-entry', (req, reply) => { if (!a(req, reply)) return; reply.send({ success: true }); });
   app.get('/api/voice-agent/session-errors', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
-  app.get('/api/voice-agent/game-session/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ success: true, duration: 900, time_left: 900, start_time: null, status: 'waiting', ended_at: null, is_processed: false, has_results: false, session_id: null, session_status: null }); });
+  app.get('/api/voice-agent/game-session/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ success: true, duration: 900, time_left: 900, start_time: null, status: 'waiting', ended_at: null, is_processed: false, has_results: false, session_id: null, session_status: null, iceServers: [{ urls: 'stun:176.108.250.112:3478' }, { urls: 'turn:176.108.250.112:3478', username: 'skilltrain', credential: 'skilltrain' }] }); });
   app.get('/api/voice-agent/game-state/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ state: 'idle', messages: [] }); });
   app.get('/api/voice-agent/game-history/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/voice-agent/session-screen/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ mode: 'training', title: '', description: {}, videos: {}, competence: '', duration: 900, is_camera_required: false, interlocutor: {}, notes: null }); });
@@ -27,5 +27,7 @@ export function registerVoiceAgent(app: FastifyInstance, _ctx: ApiCtx, deps: Sec
   app.get('/api/games/:id/description', (req, reply) => { if (!a(req, reply)) return; reply.send({ description: '' }); });
   app.get('/api/games/:id/poster', (req, reply) => { if (!a(req, reply)) return; reply.send({ poster: null }); });
   app.get('/api/skills/:scenarioId/all', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
-  app.post('/broadcasting/auth', (req, reply) => { if (!a(req, reply)) return; reply.send({ auth: '' }); });
+  app.post('/broadcasting/auth', (req, reply) => { if (!a(req, reply)) return; const body = req.body as { channel_name?: string; socket_id?: string } | null; reply.send({ auth: 'v2lnf5ejsssucl8ohi8o:clone-auth-' + (body?.socket_id ?? '0') }); });
+  app.post('/broadcasting/user-auth', (req, reply) => { if (!a(req, reply)) return; reply.send({ auth: 'v2lnf5ejsssucl8ohi8o:clone-user-auth' }); });
+  app.post('/pusher/auth', (req, reply) => { if (!a(req, reply)) return; reply.send({ auth: 'v2lnf5ejsssucl8ohi8o:clone-auth' }); });
 }
