@@ -6,6 +6,7 @@ export function registerFaq(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps
   const { store } = ctx;
   const a = (req: FastifyRequest, reply: FastifyReply) => deps.requireAuth(req, reply, ctx);
   app.get('/api/faq', (req, reply) => { if (!a(req, reply)) return; reply.send({ sections: store.faqSections, articles: store.faqArticles }); });
+  app.get('/api/faq/', (req, reply) => { if (!a(req, reply)) return; reply.send({ sections: store.faqSections, articles: store.faqArticles }); });
   app.get('/api/faq/articles', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: store.faqArticles }); });
   app.post('/api/faq/copy', (req, reply) => { if (!a(req, reply)) return; reply.send({ id: store.id(), message: 'Скопировано' }); });
   app.get('/api/pages/faq', (req, reply) => { if (!a(req, reply)) return; reply.send({ sections: store.faqSections, articles: store.faqArticles }); });
