@@ -1,6 +1,7 @@
 import type { FastifyInstance, FastifyRequest, FastifyReply } from 'fastify';
 import type { ApiCtx } from '../registry.ts';
 import type { SectionDeps } from './shared.ts';
+import { generateLiveKitToken } from '../../livekit-proxy.ts';
 
 export function registerVoiceAgent(app: FastifyInstance, _ctx: ApiCtx, deps: SectionDeps): void {
   const a = (req: FastifyRequest, reply: FastifyReply) => deps.requireAuth(req, reply, _ctx);
@@ -15,7 +16,7 @@ export function registerVoiceAgent(app: FastifyInstance, _ctx: ApiCtx, deps: Sec
   app.get('/api/voice-agent/game-history/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/voice-agent/session-screen/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ mode: 'training', title: '', description: {}, videos: {}, competence: '', duration: 900, is_camera_required: false, interlocutor: {}, notes: null }); });
   app.get('/api/voice-agent/ai-profile-settings/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ profile: null }); });
-  app.post('/api/voice-agent/agent-session/:gameId', (req, reply) => { if (!a(req, reply)) return; reply.send({ success: true, session_id: 'mock-session' }); });
+  app.post('/api/voice-agent/agent-session/:gameId', (req, reply) => { if (!a(req, reply)) return; const gameId = (req.params as { gameId: string }).gameId; const { url, token, session_id } = generateLiveKitToken(gameId); reply.send({ success: true, session_id, url, token }); });
   app.post('/api/voice-agent/end-session/:sessionId', (req, reply) => { if (!a(req, reply)) return; reply.send({ success: true }); });
   app.put('/api/voice-agent/session-screen/:gameId/notes', (req, reply) => { if (!a(req, reply)) return; reply.code(204).send(); });
   app.get('/api/voice-agent/loop-avatars/:avatarId/v1/transitions.json', (req, reply) => { if (!a(req, reply)) return; reply.send({ transitions: [] }); });

@@ -6,6 +6,7 @@ import { registerApi } from './api/registry.ts';
 import { setupWebSocket } from './websocket.ts';
 import { setupStun } from './stun.ts';
 import { setupVoiceSession } from './voice-session.ts';
+import { setupLiveKitProxy } from './livekit-proxy.ts';
 
 export async function buildApp(config: Config): Promise<FastifyInstance> {
   const { default: Fastify } = await import('fastify');
@@ -37,6 +38,7 @@ export async function buildApp(config: Config): Promise<FastifyInstance> {
   setupWebSocket(app);
   setupStun(app);
   setupVoiceSession(app, config.referenceDir);
+  setupLiveKitProxy(app);
 
   return app;
 }
