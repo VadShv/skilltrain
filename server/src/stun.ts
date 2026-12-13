@@ -3,7 +3,7 @@ import type { FastifyInstance } from 'fastify';
 
 export function setupStun(app: FastifyInstance, port = 3478): void {
   try {
-    const server = createServer();
+    const server = createServer({ type: 'udp4' });
     server.listen(port, '0.0.0.0', () => {
       app.log.info({ port }, 'STUN server listening');
     });
