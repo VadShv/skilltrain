@@ -5,6 +5,7 @@ import { registerWeb } from './web.ts';
 import { registerApi } from './api/registry.ts';
 import { setupWebSocket } from './websocket.ts';
 import { setupStun } from './stun.ts';
+import { setupVoiceSession } from './voice-session.ts';
 
 export async function buildApp(config: Config): Promise<FastifyInstance> {
   const { default: Fastify } = await import('fastify');
@@ -34,6 +35,7 @@ export async function buildApp(config: Config): Promise<FastifyInstance> {
   await registerWeb(app, config.webDir, config.publicUrl);
   setupWebSocket(app);
   setupStun(app);
+  setupVoiceSession(app, config.referenceDir);
 
   return app;
 }

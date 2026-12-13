@@ -18,9 +18,8 @@ export function setupWebSocket(app: FastifyInstance): void {
       wss.handleUpgrade(req, socket, head, (ws) => {
         wss.emit('connection', ws, req);
       });
-    } else {
-      socket.destroy();
     }
+    // Don't destroy - let other handlers process
   });
 
   wss.on('connection', (ws) => {
