@@ -11,6 +11,7 @@ export function registerOrganization(app: FastifyInstance, ctx: ApiCtx, deps: Se
   app.get('/api/organizations/user-stats', (req, reply) => { if (!a(req, reply)) return; reply.send({ total_users: store.users.length, active_users: store.users.length }); });
   app.get('/api/organizations/:id', (req, reply) => { if (!a(req, reply)) return; const id = Number((req.params as { id: string }).id); reply.send(store.organizations.find((o) => o.id === id) ?? { message: 'Не найдено' }); });
   app.get('/api/departments/all', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [{ id: 1, title: 'Продажи' }, { id: 2, title: 'Поддержка' }] }); });
+  app.get('/api/departments', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [{ id: 1, title: 'Продажи' }, { id: 2, title: 'Поддержка' }] }); });
   app.get('/api/organization-settings', (req, reply) => { if (!a(req, reply)) return; reply.send({ language: 'ru', timezone: 'Europe/Moscow' }); });
   app.get('/api/organization-settings/ai-sessions', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/positions/', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [{ id: 1, title: 'Менеджер' }, { id: 2, title: 'Специалист' }, { id: 3, title: 'Руководитель' }] }); });

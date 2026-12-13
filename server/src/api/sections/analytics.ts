@@ -5,6 +5,7 @@ import type { SectionDeps } from './shared.ts';
 export function registerAnalytics(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps): void {
   const { store } = ctx;
   const auth = (req: import('fastify').FastifyRequest, reply: import('fastify').FastifyReply) => deps.requireAuth(req, reply, ctx);
+  app.get('/api/analytics', (req, reply) => { if (!auth(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/analytics/competence/top-players', (req, reply) => { if (!auth(req, reply)) return; reply.send({ data: store.users.slice(0, 10).map((u) => ({ id: u.id, name: u.name, score: u.rating })) }); });
   app.get('/api/analytics/competence/games-players', (req, reply) => { if (!auth(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/analytics/competence/skills-players', (req, reply) => { if (!auth(req, reply)) return; reply.send({ data: [] }); });

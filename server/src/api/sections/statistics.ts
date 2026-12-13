@@ -4,6 +4,7 @@ import type { SectionDeps } from './shared.ts';
 
 export function registerStatistics(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps): void {
   const a = (req: FastifyRequest, reply: FastifyReply) => deps.requireAuth(req, reply, ctx);
+  app.get('/api/statistics', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/statistics/activity-calendar', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/statistics/competence-progress', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.get('/api/statistics/evaluation-gap', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
