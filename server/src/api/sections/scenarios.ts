@@ -1,6 +1,8 @@
 import type { FastifyInstance, FastifyRequest, FastifyReply } from 'fastify';
 import type { ApiCtx } from '../registry.ts';
 import type { SectionDeps } from './shared.ts';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 
 export function registerScenarios(app: FastifyInstance, ctx: ApiCtx, deps: SectionDeps): void {
   const { store } = ctx;
@@ -20,5 +22,18 @@ export function registerScenarios(app: FastifyInstance, ctx: ApiCtx, deps: Secti
   app.post('/api/scenarios/optimize-ai-description', (req, reply) => { if (!a(req, reply)) return; reply.send({ description: '' }); });
   app.get('/api/scenarios/protocol-preview', (req, reply) => { if (!a(req, reply)) return; reply.send({ preview: null }); });
   app.get('/api/scenarios/:id', (req, reply) => { if (!a(req, reply)) return; const id = Number((req.params as { id: string }).id); reply.send(store.scenarios.find((s) => s.id === id) ?? { message: 'Не найдено' }); });
-  app.get('/api/scenarios/image/:id', (req, reply) => { if (!a(req, reply)) return; reply.send({ url: null, hasImg: false }); });
+  app.get('/api/scenarios/image/:id', (req, reply) => {
+    if (!a(req, reply)) return;
+    const id = (req.params as { id: string }).id;
+    const variant = (req.query as { variant?: string }).variant || 'card';
+    const imgPath = resolve(ctx.config.referenceDir, 'images', `${id}_${variant}.webp`);
+    if (existsSync(imgPath)) {
+      const buf = readFileSync(imgPath);
+      reply.header('Content-Type', 'image/webp');
+      reply.header('Cache-Control', 'public, max-age=86400');
+      reply.send(buf);
+      return;
+    }
+    reply.code(404).send({ url: null, hasImg: false });
+  });
 }

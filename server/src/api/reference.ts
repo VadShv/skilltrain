@@ -43,6 +43,7 @@ export function serveReference(ref: ReferenceData, req: FastifyRequest, reply: F
   const url = req.url.split('?')[0]!;
   let path = url;
   if (!path.startsWith('/api/')) return false;
+  if (path.endsWith('/') && path.length > 5) path = path.slice(0, -1);
   let data = ref.get(path);
   if (data !== undefined) {
     reply.send(data);

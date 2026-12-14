@@ -101,6 +101,8 @@ export async function registerApi(app: FastifyInstance, config: Config): Promise
     const url = req.url.split('?')[0]!;
     if (!url.startsWith('/api/')) return done();
     if (url === '/api/user') return done();
+    if (url.startsWith('/api/scenarios/image/')) return done();
+    if (url === '/api/notifications/unread-count') return done();
     const isPublic = PUBLIC_API.has(url);
     if (!isPublic) {
       const user = currentUser(req, ctx);
