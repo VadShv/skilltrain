@@ -12,7 +12,17 @@ export function registerScenarios(app: FastifyInstance, ctx: ApiCtx, deps: Secti
   app.get('/api/scenarios/all-for-ai', (req, reply) => { if (!a(req, reply)) return; reply.send(store.scenarios); });
   app.get('/api/scenarios/all-public-for-ai', (req, reply) => { if (!a(req, reply)) return; reply.send(store.scenarios.filter((s) => s.isPublic)); });
   app.get('/api/scenarios/all-vs-player', (req, reply) => { if (!a(req, reply)) return; reply.send(store.scenarios); });
-  app.get('/api/scenarios/library', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: store.scenarios }); });
+  app.get('/api/scenarios/library', (req, reply) => {
+    if (!a(req, reply)) return;
+    const q = req.query as { competenceId?: string; excludeUpcoming?: string };
+    if (q.competenceId) {
+      const refPath = resolve(ctx.config.referenceDir, 'scenarios__library__filtered.json');
+      if (existsSync(refPath)) { reply.send(JSON.parse(readFileSync(refPath, 'utf8'))); return; }
+      reply.send({ total: 0, items: [] });
+      return;
+    }
+    reply.send({ data: store.scenarios });
+  });
   app.get('/api/scenarios/folders', (req, reply) => { if (!a(req, reply)) return; reply.send({ data: [] }); });
   app.post('/api/scenarios/folders/move', (req, reply) => { if (!a(req, reply)) return; reply.send({ message: 'Перемещено' }); });
   app.post('/api/scenarios/copy', (req, reply) => { if (!a(req, reply)) return; reply.send({ id: store.id(), message: 'Скопировано' }); });
